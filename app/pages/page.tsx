@@ -80,7 +80,7 @@ function PublishedPageContent() {
         </div>
       </article>
       )}
-      {page && (isPremiumParchment(page.body) || !isMagicalScrollEnabled(page.use_magical_scroll)) && <RelatedTopics key={page.id} slug={page.slug} />}
+      {page && !isPremiumParchment(page.body) && !isMagicalScrollEnabled(page.use_magical_scroll) && <RelatedTopics key={page.id} slug={page.slug} />}
       <Link className="mt-8 inline-block text-amber-300 underline" href="/">صفحۂ اول</Link>
     </main>
   );

@@ -99,6 +99,6 @@ export function ArticleBrowser() {
                   </div>
                 </article>
     )}
-    {(isPremiumParchment(selected.body) || !isMagicalScrollEnabled(selected.use_magical_scroll)) && <RelatedTopics key={selected.id} slug={selected.slug} />}
+    {!isPremiumParchment(selected.body) && !isMagicalScrollEnabled(selected.use_magical_scroll) && <RelatedTopics key={selected.id} slug={selected.slug} />}
   </section>
 }
