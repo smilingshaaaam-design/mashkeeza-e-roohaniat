@@ -23,7 +23,7 @@ article.premium-sheet {
   background-size: 100% var(--city-height, calc(35vw + 8rem)), cover;
   background-position: center bottom, center center;
   background-repeat: no-repeat;
-  background-attachment: scroll, fixed;
+  background-attachment: scroll, scroll;
 }
 [data-parchment-scene] > footer > img,
 [data-parchment-scene] > footer > .bg-gradient-to-b { display: none; }
