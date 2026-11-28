@@ -9,7 +9,12 @@ article.premium-sheet {
   background-repeat: no-repeat;
 }
 /* Each slice samples the same image. Only the writing surfaces grow with content. */
-.premium-sky { min-height: 56.1354020cqw; background-size: 100% 385.9296482%; background-position: center 0.0000000%; }
+.premium-sky {
+  min-height: 33.145275cqw;
+  background-size: 100% 653.617021%;
+  background-position: center 12.528824%;
+  mask: url('./crown-mask.svg') center / 100% 100% no-repeat;
+}
 .premium-writing { min-height: 78.7023977cqw; background-size: 100% 275.2688172%; background-position: center 40.6952965%; }
 .premium-desk { min-height: 46.5444288cqw; background-size: 100% 465.4545455%; background-position: center 79.2703151%; }
 .premium-topics { min-height: 25.2468265cqw; background-size: 100% 858.1005587%; background-position: center 94.7678703%; }
@@ -26,8 +31,8 @@ article.premium-sheet {
   background: radial-gradient(ellipse, #fff8bcaa, #ffc45c40 40%, transparent 72%);
   animation: parchment-light 3.8s ease-in-out infinite alternate;
 }
-.premium-sky::before { left: 9.4%; top: 71%; }
-.premium-sky::after { left: 84.6%; top: 71%; animation-delay: -2.2s; }
+.premium-sky::before { left: 9.4%; top: 51%; }
+.premium-sky::after { left: 84.6%; top: 51%; animation-delay: -2.2s; }
 .premium-desk::after { left: 89.4%; top: 50%; animation-delay: -1s; }
 @keyframes parchment-light { from { opacity: .12; } to { opacity: .7; } }
 @media (prefers-reduced-motion: reduce) {
