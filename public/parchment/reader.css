@@ -1,6 +1,6 @@
 .premium-reader-shell { width: 100%; max-width: none; padding: 0; }
 article.premium-sheet {
-  box-sizing: border-box; container-type: inline-size; width: 100%; max-width: none; overflow-x: clip;
+  box-sizing: border-box; container-type: inline-size; width: 98%; max-width: none; overflow-x: clip;
   margin: auto; padding: 0; border: 0; border-radius: 0; background: transparent;
   color: #25130e; font-family: 'Noto Nastaliq Urdu', serif; overflow-wrap: anywhere;
 }
@@ -10,17 +10,16 @@ article.premium-sheet {
 }
 /* Each slice samples the same image. Only the writing surfaces grow with content. */
 .premium-sky {
-  transform: scaleX(1.10608424);
   min-height: 33.145275cqw;
   background-size: 100% 653.617021%;
   background-position: center 12.528824%;
   mask: url('./crown-mask.svg') center / 100% 100% no-repeat;
 }
-.premium-writing { min-height: 78.7023977cqw; background-size: 110.608424% 275.2688172%; background-position: center 40.6952965%; }
-.premium-sheet > .premium-desk { min-height: 46.5444288cqw; background-image: url(./full-width-desk.webp); background-size: 100% 100%; }
+.premium-writing { min-height: 78.7023977cqw; background-size: 100% 275.2688172%; background-position: center 40.6952965%; mask: url(./paper-sides.svg) center / 100% 100% no-repeat; }
+.premium-sheet > .premium-desk { min-height: 46.5444288cqw; background-size: 100% 465.4545455%; background-position: center 79.2703151%; mask: url(./desk-sides.svg) center / 100% 100% no-repeat; }
 .premium-topics { min-height: 25.2468265cqw; background-size: 100% 858.1005587%; background-position: center 94.7678703%; }
 .premium-night { min-height: 10.0141044cqw; background-size: 100% 2163.3802817%; background-position: center 100.0000000%; }
-.premium-writing { display: flow-root; padding: 0 clamp(16px, 4%, 64px) 2%; text-align: center; font-size: clamp(17px,4.25cqw,34px); line-height: 2.35; }
+.premium-writing { display: flow-root; padding: 0 clamp(22px, 6%, 90px) 2%; text-align: center; font-size: clamp(17px,4.25cqw,34px); line-height: 2.35; }
 .premium-writing > h1 { margin: 0 0 .15em; color: #660e06; font-weight: 700; font-size: clamp(26px,8cqw,68px); line-height: 1.95; }
 .premium-writing > p { margin: 0 0 .3em; color: inherit; }
 .premium-writing a { color: #673312; text-decoration: underline; }
