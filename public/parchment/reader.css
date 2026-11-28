@@ -17,17 +17,28 @@ article.premium-sheet {
 }
 .premium-writing { min-height: 78.7023977cqw; background-size: 100% 275.2688172%; background-position: center 40.6952965%; mask: url(./paper-sides.svg) center / 100% 100% no-repeat; }
 .premium-sheet > .premium-desk { min-height: 46.5444288cqw; background-size: 100% 465.4545455%; background-position: center 79.2703151%; mask: url(./desk-sides.svg) center / 100% 100% no-repeat; }
-/* Use the footer city behind the transparent scroll and the space below it. */
+/* One city spans the scroll and footer. The desert shows through the paper masks. */
+[data-parchment-scene], body:has(> main.premium-reader-shell) {
+  background-image: url(/images/footer-city.png), url(/images/desert-scene.png);
+  background-size: 100% var(--city-height, calc(35vw + 8rem)), cover;
+  background-position: center bottom, center center;
+  background-repeat: no-repeat;
+  background-attachment: scroll, fixed;
+}
+[data-parchment-scene] > footer > img,
+[data-parchment-scene] > footer > .bg-gradient-to-b { display: none; }
+[data-parchment-scene] div:has(> #hero-stage) {
+  mask-image: linear-gradient(to bottom, black 65%, transparent);
+}
 .premium-sheet > .premium-topics {
   min-height: 35.26cqw; padding: 2cqw 18% 16cqw; text-align: center;
-  background-image: url(./topics-scroll.webp), url(/images/footer-city.png);
-  background-size: 100% calc(100% - 8.75cqw), cover;
-  background-position: center top, center bottom;
+  background-image: url(./topics-scroll.webp);
+  background-size: 100% calc(100% - 8.75cqw);
+  background-position: center top;
 }
 .premium-sheet > .premium-night { display: none; }
 .premium-topics:empty + .premium-night {
-  display: block; min-height: 10cqw;
-  background: url(/images/footer-city.png) center bottom / cover no-repeat;
+  display: block; min-height: 10cqw; background: transparent;
 }
 .premium-writing { display: flow-root; padding: 0 clamp(22px, 6%, 90px) 2%; text-align: center; font-size: clamp(17px,4.25cqw,34px); line-height: 2.35; }
 .premium-writing > h1 { margin: 0 0 .15em; color: #660e06; font-weight: 700; font-size: clamp(26px,8cqw,68px); line-height: 1.95; }
