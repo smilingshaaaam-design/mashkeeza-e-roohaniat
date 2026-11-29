@@ -1,6 +1,6 @@
 .premium-reader-shell { width: 100%; max-width: none; padding: 0; }
 article.premium-sheet {
-  box-sizing: border-box; container-type: inline-size; width: 100%; max-width: none; overflow-x: clip;
+  box-sizing: border-box; container-type: inline-size; width: 98%; max-width: none; overflow-x: clip;
   margin: auto; padding: 0; border: 0; border-radius: 0; background: transparent;
   color: #25130e; font-family: 'Noto Nastaliq Urdu', serif; overflow-wrap: anywhere;
 }
@@ -17,8 +17,6 @@ article.premium-sheet {
 }
 .premium-writing { min-height: 78.7023977cqw; background-size: 100% 275.2688172%; background-position: center 40.6952965%; mask: url(./paper-sides.svg) center / 100% 100% no-repeat; }
 .premium-sheet > .premium-desk { min-height: 46.5444288cqw; background-size: 100% 465.4545455%; background-position: center 79.2703151%; mask: url(./desk-sides.svg) center / 100% 100% no-repeat; }
-/* Overlap the masked slices so fractional pixels cannot expose a hairline. */
-.premium-writing, .premium-sheet > .premium-desk { margin-block-start: -2px; }
 /* One city spans the scroll and footer. The desert shows through the paper masks. */
 [data-parchment-scene], body:has(> main.premium-reader-shell) {
   position: relative;
@@ -79,6 +77,5 @@ article.premium-sheet {
 .premium-topics .topics-scroll-roller, .premium-topics .topics-scroll-art,
 .premium-topics .ancient-related-heading > span { display: none; }
 .premium-sheet .premium-topics .topics-scroll-paper { margin: 0; padding: 0; background: none; border: 0; box-shadow: none; }
-.premium-topics .topics-scroll-paper::before { content: none; }
 .premium-topics h2 { margin: 0; color: #57200d; font-size: clamp(18px,4.6cqw,36px); line-height: 2; }
 .premium-topics .tags a, .premium-topics .tags span { display: inline-block; margin: 0 .25em; padding: 0; border: 0; }
