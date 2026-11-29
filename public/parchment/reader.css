@@ -17,6 +17,8 @@ article.premium-sheet {
 }
 .premium-writing { min-height: 78.7023977cqw; background-size: 100% 275.2688172%; background-position: center 40.6952965%; mask: url(./paper-sides.svg) center / 100% 100% no-repeat; }
 .premium-sheet > .premium-desk { min-height: 46.5444288cqw; background-size: 100% 465.4545455%; background-position: center 79.2703151%; mask: url(./desk-sides.svg) center / 100% 100% no-repeat; }
+/* Overlap the masked slices so fractional pixels cannot expose a hairline. */
+.premium-writing, .premium-sheet > .premium-desk { margin-block-start: -2px; }
 /* One city spans the scroll and footer. The desert shows through the paper masks. */
 [data-parchment-scene], body:has(> main.premium-reader-shell) {
   position: relative;
