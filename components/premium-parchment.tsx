@@ -34,7 +34,7 @@ export function PremiumParchment({ item }: { item: Item }) {
   }, [])
 
   return <article ref={sheetRef} className="premium-sheet" lang="ur" dir="rtl">
-    <link rel="stylesheet" href="/parchment/reader.css" precedence="parchment" />
+    <link rel="stylesheet" href="/parchment/reader.css?v=20261129-seams2" precedence="parchment" />
     <div className="premium-sky" aria-hidden="true" />
     <div className="premium-writing">
       <h1>{item.title}</h1>
