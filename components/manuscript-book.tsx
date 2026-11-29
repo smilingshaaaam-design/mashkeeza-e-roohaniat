@@ -751,6 +751,6 @@ export function ManuscriptBook({ topic, cards, topics, menuItems, hash, navigati
       {card && <span aria-live="polite">{page + 1}–{Math.min(page + 2, count)} / {count}</span>}
       <button disabled={!intro && !nextLocation && page + 2 >= count} onClick={() => turn(1)}>اگلا صفحہ</button>
     </div>}
-  {!intro && entry && <div className="book-related-topics" key={entry.id}><RelatedTopics slug={entry.slug} /></div>}
+  {!intro && entry && <div className="book-related-topics premium-book-topics" key={entry.id}><RelatedTopics slug={entry.slug} /><style jsx global>{` .premium-book-topics .horizontal-topics-scroll { background: url(/parchment/topics-scroll.webp) center / 100% 100% no-repeat; padding: 1rem 16% 2rem; } .premium-book-topics .topics-scroll-paper { background: none; padding: 0; min-height: 0; } .premium-book-topics .topics-scroll-paper::before, .premium-book-topics .topics-scroll-paper::after, .premium-book-topics .topics-scroll-art, .premium-book-topics .topics-scroll-roller, .premium-book-topics .ancient-related-heading > span { display: none !important; content: none !important; } .premium-book-topics .horizontal-topics-scroll:empty { display: none; } `}</style></div>}
   </>
 }
