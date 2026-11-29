@@ -539,8 +539,8 @@ export function MainNav() {
         </ul>
       </div>
       {topic && <ManuscriptBook key={bookSession} navigation={bookNavigation} topic={topic} topics={bookTopics} menuItems={items.map(item => bookTopics.find(book => book.id === item.id) ?? item)} cards={cards} hash={activeHash} />}
-      {cardHost && (!activeHash || topic) && createPortal(
-        <TopicCardGrid items={items} showGrid={!topic} turnToCard={href => {
+      {cardHost && (!activeHash || topic || activeHash.startsWith('#article-')) && createPortal(
+        <TopicCardGrid items={items} showGrid={!topic && !activeHash} turnToCard={href => {
           const target = bookNavigation.current?.turnTo(href)
           if (!target) return false
           activeTopicHref.current = target.split('/')[0]
