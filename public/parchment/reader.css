@@ -19,11 +19,19 @@ article.premium-sheet {
 .premium-sheet > .premium-desk { min-height: 46.5444288cqw; background-size: 100% 465.4545455%; background-position: center 79.2703151%; mask: url(./desk-sides.svg) center / 100% 100% no-repeat; }
 /* One city spans the scroll and footer. The desert shows through the paper masks. */
 [data-parchment-scene], body:has(> main.premium-reader-shell) {
-  background-image: url(/images/footer-city.png), url(/images/desert-scene.png);
-  background-size: 100% var(--city-height, calc(35vw + 8rem)), cover;
-  background-position: center bottom, center center;
-  background-repeat: no-repeat;
-  background-attachment: scroll, scroll;
+  position: relative;
+  isolation: isolate;
+  background: url(/images/desert-scene.png) center / cover no-repeat;
+}
+[data-parchment-scene]::before, body:has(> main.premium-reader-shell)::before {
+  content: '';
+  position: absolute;
+  inset: auto 0 0;
+  height: calc(var(--city-height, calc(35vw + 8rem)) + 4vw);
+  background: url(/images/footer-city.png) center bottom / 100% 100% no-repeat;
+  mask-image: linear-gradient(to bottom, transparent, black 3.8vw);
+  pointer-events: none;
+  z-index: -1;
 }
 [data-parchment-scene] > footer > img,
 [data-parchment-scene] > footer > .bg-gradient-to-b { display: none; }
