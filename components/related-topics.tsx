@@ -121,6 +121,10 @@ export function RelatedTopics({ slug, visible = true }: { slug?: string; visible
         a.ancient-related-inscription{color:#382410;font-weight:700;text-decoration:underline;text-decoration-color:#a47c35;text-decoration-thickness:1px;text-underline-offset:.27em;border:0;cursor:pointer}
         a.ancient-related-inscription:hover{color:#68252b;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.24em}
         a.ancient-related-inscription:focus-visible{outline:2px solid #793b20;outline-offset:2px}
+
+        .book-related-topics .horizontal-topics-scroll{background:url('/parchment/topics-scroll.webp') center/100% 100% no-repeat;padding:clamp(20px,4vw,40px) 18% clamp(34px,6vw,65px);min-height:clamp(130px,24vw,260px);box-sizing:border-box}
+        .book-related-topics .topics-scroll-paper{padding:0;min-height:0}
+        .book-related-topics .topics-scroll-paper::before,.book-related-topics .topics-scroll-paper::after,.book-related-topics .topics-scroll-art,.book-related-topics .topics-scroll-roller,.book-related-topics .ancient-related-heading>span{display:none!important;content:none!important}
         @keyframes relatedScrollAppear{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
         @media(max-width:480px){.horizontal-topics-scroll{--roller-width:clamp(20px,7vw,33px);padding-block:8px}.topics-scroll-paper{padding-inline:.55rem}.ancient-related-list{gap:.24em .48em}.ancient-related-heading{gap:.35em}}
         @media(prefers-reduced-motion:reduce){.horizontal-topics-scroll{animation:none}}
