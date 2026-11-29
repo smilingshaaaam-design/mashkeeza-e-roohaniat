@@ -492,6 +492,7 @@ export function MagicalSmoke({
 
     const scene = anchorSelector ? document.querySelector(anchorSelector)?.closest("main")?.parentElement : null;
     let paused = scene?.hasAttribute("data-parchment-scene") ?? false;
+    parent.style.visibility = paused ? "hidden" : "";
     const resize = () => {
       if (paused) return;
       dpr = Math.min(window.devicePixelRatio || 1, 1.5);
@@ -622,6 +623,7 @@ export function MagicalSmoke({
       const shouldPause = scene?.hasAttribute("data-parchment-scene") ?? false;
       if (paused === shouldPause) return;
       paused = shouldPause;
+      parent.style.visibility = paused ? "hidden" : "";
       cancelAnimationFrame(raf);
       if (!paused) {
         resize();
@@ -643,6 +645,7 @@ export function MagicalSmoke({
 
     return () => {
       playbackObserver.disconnect();
+      parent.style.visibility = "";
       cancelled = true; cancelAnimationFrame(raf); cancelAnimationFrame(rz);
       window.removeEventListener("resize", resize); window.removeEventListener("load", resize);
       ro?.disconnect(); io?.disconnect(); window.removeEventListener("mousemove", mm); window.removeEventListener("touchmove", tm);
