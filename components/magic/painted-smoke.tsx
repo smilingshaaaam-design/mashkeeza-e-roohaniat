@@ -490,7 +490,10 @@ export function MagicalSmoke({
 
     for (const dh of DOT_HUES) getDotSprite(dh); for (const gh of GLYPH_HUES) getStarFlashSprite(gh);
 
+    const scene = anchorSelector ? document.querySelector(anchorSelector)?.closest("main")?.parentElement : null;
+    let paused = scene?.hasAttribute("data-parchment-scene") ?? false;
     const resize = () => {
+      if (paused) return;
       dpr = Math.min(window.devicePixelRatio || 1, 1.5);
       const host = parent.parentElement, anchorEl = anchorSelector ? document.querySelector(anchorSelector) : null, anchored = !!(anchorEl && host);
       let ax = 0, ay = 0, aw = 0, ah = 0;
@@ -614,13 +617,32 @@ export function MagicalSmoke({
     let cancelled = false; const warm: Array<() => void> = [];
     for (const hue of SMOKE_HUES) for (let v = 0; v < 3; v++) warm.push(() => { getNoiseSprite(hue, v); });
     for (const text of new Set(glyphs)) warm.push(() => { const hh = glyphHueFor(text); getGlyphSprite(text, hh); getSoftSprite(hh, 68); });
+    let ready = false;
+    const syncPlayback = () => {
+      const shouldPause = scene?.hasAttribute("data-parchment-scene") ?? false;
+      if (paused === shouldPause) return;
+      paused = shouldPause;
+      cancelAnimationFrame(raf);
+      if (!paused) {
+        resize();
+        last = performance.now();
+        if (ready) raf = requestAnimationFrame(frame);
+      }
+    };
+    const playbackObserver = new MutationObserver(syncPlayback);
+    if (scene) playbackObserver.observe(scene, { attributes: true, attributeFilter: ["data-parchment-scene"] });
     const runWarm = () => {
       if (cancelled) return; const job = warm.shift();
-      if (job) { job(); setTimeout(runWarm, 0); } else { last = performance.now(); raf = requestAnimationFrame(frame); }
+      if (job) { job(); setTimeout(runWarm, 0); } else {
+        ready = true;
+        last = performance.now();
+        if (!paused) raf = requestAnimationFrame(frame);
+      }
     };
     runWarm();
 
     return () => {
+      playbackObserver.disconnect();
       cancelled = true; cancelAnimationFrame(raf); cancelAnimationFrame(rz);
       window.removeEventListener("resize", resize); window.removeEventListener("load", resize);
       ro?.disconnect(); io?.disconnect(); window.removeEventListener("mousemove", mm); window.removeEventListener("touchmove", tm);
