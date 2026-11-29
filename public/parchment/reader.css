@@ -87,5 +87,4 @@ article.premium-sheet {
 .premium-sheet > .premium-sky { position:relative; z-index:1; }
 .premium-sheet > .premium-writing { margin-block-start:-8px; padding-block-start:8px; }
 .premium-sheet > .premium-desk { margin-block-start:-8px; mask-image: url('./desk-sides.svg'), linear-gradient(to bottom,transparent 35%,black 58%,black 90%,transparent 100%); mask-composite:add; }
-.premium-sheet > .premium-desk::before { content:''; position:absolute; inset:55% 0 0; background:inherit; background-size:100% 222%; background-position:center bottom; mask-image:linear-gradient(to bottom,transparent,black 25%,black 85%,transparent); pointer-events:none; }
 .premium-sheet .premium-topics .topics-scroll-paper::before,.premium-sheet .premium-topics .topics-scroll-paper::after { display:none !important; content:none !important; }
