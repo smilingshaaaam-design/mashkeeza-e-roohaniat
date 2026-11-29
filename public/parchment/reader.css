@@ -79,5 +79,6 @@ article.premium-sheet {
 .premium-topics .topics-scroll-roller, .premium-topics .topics-scroll-art,
 .premium-topics .ancient-related-heading > span { display: none; }
 .premium-sheet .premium-topics .topics-scroll-paper { margin: 0; padding: 0; background: none; border: 0; box-shadow: none; }
+.premium-topics .topics-scroll-paper::before { content: none; }
 .premium-topics h2 { margin: 0; color: #57200d; font-size: clamp(18px,4.6cqw,36px); line-height: 2; }
 .premium-topics .tags a, .premium-topics .tags span { display: inline-block; margin: 0 .25em; padding: 0; border: 0; }
