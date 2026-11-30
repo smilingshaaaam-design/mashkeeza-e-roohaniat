@@ -395,3 +395,37 @@ summary,
 
 /* Curved manuscript lettering remains Unicode SVG text. */
 .ms-curve-svg{display:block;overflow:visible;user-select:text;-webkit-user-select:text;pointer-events:auto}.ms-curve-svg text{font-family:inherit;font-weight:inherit;user-select:text;-webkit-user-select:text}
+
+/* Alternate homepage preview: extend the footer's blue night sky behind cards. */
+#home-topic-cards:not(:empty) {
+  position: relative;
+  isolation: isolate;
+  background-color: #244e86;
+  background-image:
+    linear-gradient(to bottom, #070a1f 0, transparent clamp(65px, 11vw, 150px), transparent 86%, #285889 100%),
+    radial-gradient(ellipse at 30% 64%, #457cba80, transparent 65%),
+    radial-gradient(ellipse at 78% 24%, #5487bc80, transparent 65%),
+    linear-gradient(160deg, #193c70, #35659e 52%, #204a81);
+}
+#home-topic-cards:not(:empty)::before,
+#home-topic-cards:not(:empty)::after {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  content: '';
+  pointer-events: none;
+  background-repeat: repeat;
+  mask-image: linear-gradient(to bottom, transparent, black 10%, black 94%, transparent);
+}
+#home-topic-cards:not(:empty)::before {
+  background-image: radial-gradient(circle at 17px 31px, #fff 0 .65px, transparent 1.6px), radial-gradient(circle at 83px 63px, #d9eaff 0 .8px, transparent 2px), radial-gradient(circle at 43px 97px, #fff3da 0 .6px, transparent 1.6px);
+  background-size: 137px 121px, 193px 167px, 107px 149px;
+  animation: card-sky-twinkle 5.4s ease-in-out infinite alternate;
+}
+#home-topic-cards:not(:empty)::after {
+  background-image: radial-gradient(circle at 61px 51px, #fff 0 1px, #a5cdff75 2px, transparent 4px), radial-gradient(circle at 29px 119px, #fff 0 .65px, transparent 1.8px);
+  background-size: 231px 197px, 157px 137px;
+  animation: card-sky-twinkle 7.1s -3s ease-in-out infinite alternate-reverse;
+}
+@keyframes card-sky-twinkle { from { opacity: .35; } to { opacity: .92; } }
+@media (prefers-reduced-motion: reduce) { #home-topic-cards:not(:empty)::before, #home-topic-cards:not(:empty)::after { animation: none; opacity: .65; } }
