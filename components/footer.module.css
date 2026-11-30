@@ -4,23 +4,23 @@
 
 .credit {display:none}@media(max-width:650px){.credit{display:block;text-align:center;background:#efd093;color:#43260d;padding:12px}}
 
-/* Homepage: retain the entire supplied moon, sky, arch and lantern scene.
-   Overlay only the old decorative header; the full-width original parchment,
-   links and newsletter form remain intact. */
+/* Approved reference: replace the scenic strip only. The original parchment
+   artwork, newsletter, hit areas and brand icons below it remain unchanged. */
 :global(div:has(> .deewan-home-main > #home-topic-cards:not(:empty))) > .footer {
   --art:url('/images/mashkeeza-parchment-footer-hd.svg');
   --approved-join-offset:9.5vw;
   padding-top:var(--approved-join-offset);
+  margin-top:-1.5vw;
+  background:transparent;
 }
 :global(div:has(> .deewan-home-main > #home-topic-cards:not(:empty))) > .footer::before {
   content:"";
   position:absolute;
   z-index:1;
   pointer-events:none;
-  top:-3.5vw;left:0;right:0;
-  aspect-ratio:852 / 202;
-  background:url('/images/approved-footer-sky-hd.svg') center bottom / 100% 100% no-repeat;
-  mask-image:linear-gradient(to bottom,transparent 0%,#000 23%,#000 80%,transparent 100%);
+  top:-5vw;left:0;right:0;
+  aspect-ratio:708 / 191;
+  background:url('/images/approved-reference-footer-scene.svg') center top / 100% 100% no-repeat;
 }
 :global(div:has(> .deewan-home-main > #home-topic-cards:not(:empty))) > .footer .sheet { mask:none; }
 :global(div:has(> .deewan-home-main > #home-topic-cards:not(:empty))) > .footer .links {
