@@ -468,3 +468,5 @@ div:has(> .deewan-home-main > #home-topic-cards:not(:empty)) > footer {
 }
 #home-topic-cards:not(:empty)::before { animation-duration: 6.8s; }
 #home-topic-cards:not(:empty)::after { animation-duration: 9.2s; }
+
+/* Production release: approved card sky and slow twinkling stars, 2026-11-30. */
