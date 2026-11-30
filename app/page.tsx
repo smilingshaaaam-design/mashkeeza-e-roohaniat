@@ -35,6 +35,7 @@ export default function HomePage() {
         </div>
         <EditAwareMagic kind="smoke" />
         <ShootingStars />
+        <ShootingStars scope="cards" />
         <main className="deewan-home-main relative z-0 flex-1">
           <section aria-label="روحانی منظر" className="relative -mt-2">
             <div className="relative w-full min-h-[62.5vw] overflow-visible md:min-h-[50vw]">

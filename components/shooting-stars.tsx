@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect, useState } from 'react'
+import { createPortal } from 'react-dom'
 import { useVisualCms } from '@/components/visual-cms'
 
 type Star = {
@@ -15,10 +16,14 @@ type Star = {
 }
 
 /** Independent shooting stars: smoke, page, and all other effects remain untouched. */
-export function ShootingStars() {
+export function ShootingStars({ scope = 'hero' }: { scope?: 'hero' | 'cards' }) {
   const cms = useVisualCms()
   const [stars, setStars] = useState<Star[]>([])
   const [layerHeight, setLayerHeight] = useState(800)
+  const [cardTarget, setCardTarget] = useState<HTMLElement | null>(null)
+  useEffect(() => {
+    if (scope === 'cards') setCardTarget(document.getElementById('home-topic-cards'))
+  }, [scope])
 
   useEffect(() => {
     if (cms?.editing) {
@@ -51,6 +56,12 @@ export function ShootingStars() {
     }
 
     const measure = () => {
+      if (scope === 'cards') {
+        if (!cardTarget || cardTarget.clientHeight < 60) return null
+        const rect = cardTarget.getBoundingClientRect()
+        setLayerHeight(cardTarget.clientHeight)
+        return { rect, heroTop: 0, pageY: 0 }
+      }
       const hero = document.getElementById('hero-stage')
       if (!hero) return null
       const rect = hero.getBoundingClientRect()
@@ -67,14 +78,14 @@ export function ShootingStars() {
       const scene = measure()
       if (scene) {
         const { rect, heroTop, pageY } = scene
-        const viewportWidth = document.documentElement.clientWidth
+        const viewportWidth = scope === 'cards' ? rect.width : document.documentElement.clientWidth
         const side: Star['side'] = Math.random() < 0.5 ? 'left' : 'right'
 
         // Random starting point near either upper corner.
         const x = side === 'left'
           ? random(viewportWidth * 0.025, viewportWidth * 0.19)
           : random(viewportWidth * 0.81, viewportWidth * 0.975)
-        const y = random(8, Math.max(20, Math.min(95, heroTop * 0.38)))
+        const y = scope === 'cards' ? random(rect.height * .035, rect.height * .40) : random(8, Math.max(20, Math.min(95, heroTop * 0.38)))
 
         // Random endpoint on the actual visible desert horizon.
         // Endpoint x varies widely, so no fixed repeated shooting angle.
@@ -82,7 +93,7 @@ export function ShootingStars() {
           ? random(viewportWidth * 0.29, viewportWidth * 0.78)
           : random(viewportWidth * 0.22, viewportWidth * 0.71)
         const imageX = (targetX - rect.left) / rect.width
-        const targetY = heroTop + rect.height * horizonAt(imageX)
+        const targetY = scope === 'cards' ? Math.min(rect.height * .92, y + random(rect.height * .13, rect.height * .45)) : heroTop + rect.height * horizonAt(imageX)
         const dx = targetX - x
         const dy = Math.max(35, targetY - y)
         const angle = Math.atan2(dy, Math.abs(dx)) * (180 / Math.PI)
@@ -95,26 +106,29 @@ export function ShootingStars() {
         }, duration * 1000 + 100))
       }
       // Random 25–30 second pause between shooting stars.
-      timers.push(setTimeout(spawn, random(25000, 30000)))
+      timers.push(setTimeout(spawn, (scope === 'cards' ? random(16000, 23000) : random(25000, 30000))))
     }
 
     measure()
     window.addEventListener('resize', measure)
-    timers.push(setTimeout(spawn, random(25000, 30000)))
+    timers.push(setTimeout(spawn, scope === 'cards' ? random(2500, 5000) : random(25000, 30000)))
+    const observer = scope === 'cards' && cardTarget ? new ResizeObserver(measure) : null
+    if (observer && cardTarget) observer.observe(cardTarget)
     return () => {
       stopped = true
       window.removeEventListener('resize', measure)
+      observer?.disconnect()
       timers.forEach(clearTimeout)
     }
-  }, [cms?.editing])
+  }, [cms?.editing, scope, cardTarget])
 
   if (cms?.editing) return null
 
-  return (
+  const layer = (
     <div
       aria-hidden="true"
-      className="pointer-events-none absolute inset-x-0 top-0 z-[12] overflow-hidden"
-      style={{ height: layerHeight }}
+      className={`pointer-events-none absolute inset-x-0 top-0 overflow-hidden ${scope === 'cards' ? 'z-[-1]' : 'z-[12]'}`}
+      style={{ height: scope === 'cards' ? '100%' : layerHeight }}
     >
       <style>{`
         @keyframes mashkeeza-random-shoot {
@@ -177,4 +191,5 @@ export function ShootingStars() {
       ))}
     </div>
   )
+  return scope === 'cards' ? (cardTarget && layerHeight >= 60 && stars.length ? createPortal(layer, cardTarget) : null) : layer
 }
