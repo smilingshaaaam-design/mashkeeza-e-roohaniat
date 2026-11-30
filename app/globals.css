@@ -401,7 +401,7 @@ summary,
 #home-topic-cards:not(:empty) {
   position:relative;
   isolation:isolate;
-  background:#03061b url('/images/approved-card-sky.svg') center bottom / 100% 100% no-repeat;
+  background:#03061b url('/images/approved-card-sky-hd.svg') center bottom / 100% 100% no-repeat;
 }
 #home-topic-cards:not(:empty)::before,
 #home-topic-cards:not(:empty)::after { content:none; animation:none; }

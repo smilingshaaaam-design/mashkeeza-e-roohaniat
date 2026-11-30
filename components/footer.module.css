@@ -8,6 +8,7 @@
    Overlay only the old decorative header; the full-width original parchment,
    links and newsletter form remain intact. */
 :global(div:has(> .deewan-home-main > #home-topic-cards:not(:empty))) > .footer {
+  --art:url('/images/mashkeeza-parchment-footer-hd.svg');
   --approved-join-offset:9.5vw;
   padding-top:var(--approved-join-offset);
 }
@@ -18,7 +19,7 @@
   pointer-events:none;
   top:0;left:0;right:0;
   aspect-ratio:852 / 172;
-  background:url('/images/approved-footer-sky.svg') center top / 100% 100% no-repeat;
+  background:url('/images/approved-footer-sky-hd.svg') center top / 100% 100% no-repeat;
   mask-image:linear-gradient(to bottom,#000 0%,#000 85%,transparent 100%);
 }
 :global(div:has(> .deewan-home-main > #home-topic-cards:not(:empty))) > .footer .sheet { mask:none; }
