@@ -20,7 +20,7 @@
   top:0;left:0;right:0;
   aspect-ratio:852 / 172;
   background:url('/images/approved-footer-sky-hd.svg') center top / 100% 100% no-repeat;
-  mask-image:linear-gradient(to bottom,#000 0%,#000 85%,transparent 100%);
+  mask-image:linear-gradient(to bottom,transparent 0%,#000 18%,#000 76%,transparent 100%);
 }
 :global(div:has(> .deewan-home-main > #home-topic-cards:not(:empty))) > .footer .sheet { mask:none; }
 :global(div:has(> .deewan-home-main > #home-topic-cards:not(:empty))) > .footer .links {
