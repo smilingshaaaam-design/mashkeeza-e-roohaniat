@@ -10,6 +10,7 @@ const gmailComposeUrl = `https://mail.google.com/mail/u/0/?view=cm&fs=1&to=${enc
 export function SiteFooter() {
   return (
     <footer className="relative isolate">
+      <div className="relative isolate">
       <Image
         src="/images/footer-city.png"
         alt=""
@@ -39,7 +40,22 @@ export function SiteFooter() {
           </p>
         </div>
       </div>
-      <div className="relative bg-black/85 px-4 py-3 text-center text-amber-100">
+      </div>
+      <div className="relative" dir="ltr">
+        <img src="/images/parchment-footer.svg" width={1536} height={1024} className="block h-auto w-full" alt="Mashkeeza e Roohaniat — مشکیزہ روحانیت" />
+        <a aria-label="Email Us" href="mailto:mashkeezaeroohaniat@gmail.com" className="absolute rounded focus-visible:outline focus-visible:outline-2 focus-visible:outline-amber-900" style={{ left: '15%', top: '76%', width: '10%', height: '3%' }} />
+        <a aria-label="WhatsApp" href="https://wa.me/393888288898" className="absolute rounded focus-visible:outline focus-visible:outline-2 focus-visible:outline-amber-900" style={{ left: '15%', top: '79%', width: '11%', height: '4%' }} />
+        <a aria-label="Send Message" href="/contact" className="absolute rounded focus-visible:outline focus-visible:outline-2 focus-visible:outline-amber-900" style={{ left: '30%', top: '76%', width: '16%', height: '6%' }} />
+        <a aria-label="Facebook" href="https://www.facebook.com/share/1BFMniSQRW/" className="absolute rounded focus-visible:outline focus-visible:outline-2 focus-visible:outline-amber-900" style={{ left: '61%', top: '76%', width: '5%', height: '6%' }} />
+        <a aria-label="YouTube" href="https://youtube.com/@mashkeezaeroohaniat" className="absolute rounded focus-visible:outline focus-visible:outline-2 focus-visible:outline-amber-900" style={{ left: '66%', top: '76%', width: '5%', height: '6%' }} />
+        <a aria-label="WhatsApp" href="https://wa.me/393888288898" className="absolute rounded focus-visible:outline focus-visible:outline-2 focus-visible:outline-amber-900" style={{ left: '77%', top: '76%', width: '5%', height: '6%' }} />
+        <a aria-label="About Us" href="/about" className="absolute rounded focus-visible:outline focus-visible:outline-2 focus-visible:outline-amber-900" style={{ left: '77%', top: '52%', width: '14%', height: '4%' }} />
+        <a aria-label="Contact Us" href="/contact" className="absolute rounded focus-visible:outline focus-visible:outline-2 focus-visible:outline-amber-900" style={{ left: '77%', top: '61.5%', width: '14%', height: '4%' }} />
+        <a aria-label="Privacy Policy" href="/privacy-policy" className="absolute rounded focus-visible:outline focus-visible:outline-2 focus-visible:outline-amber-900" style={{ left: '20%', top: '85%', width: '13%', height: '5%' }} />
+        <a aria-label="Disclaimer" href="/disclaimer" className="absolute rounded focus-visible:outline focus-visible:outline-2 focus-visible:outline-amber-900" style={{ left: '44%', top: '85%', width: '11%', height: '5%' }} />
+        <a aria-label="Cookie information" href="/privacy-policy#cookie-information" className="absolute rounded focus-visible:outline focus-visible:outline-2 focus-visible:outline-amber-900" style={{ left: '65%', top: '85%', width: '15%', height: '5%' }} />
+      </div>
+      <div className="relative md:sr-only md:focus-within:not-sr-only bg-black/85 px-4 py-3 text-center text-amber-100">
         <div dir="ltr" className="mb-2 flex justify-center gap-3">
           <a href={`mailto:${contactEmail}`}
             onClick={(event) => {
