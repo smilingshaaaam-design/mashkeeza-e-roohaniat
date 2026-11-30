@@ -1,3 +1,5 @@
+import { SandGust } from '@/components/sand-gust'
+import sand from '@/components/sand-gust.module.css'
 import Image from 'next/image'
 import { ArticleBrowser } from '@/components/article-browser'
 import { SiteHeader } from '@/components/site-header'
@@ -50,7 +52,10 @@ export default function HomePage() {
               <ArticleBrowser />
             </div>
           </section>
-          <div id="home-topic-cards" />
+          <div className={sand.stage}>
+            <div id="home-topic-cards" className={sand.cards} />
+            <SandGust />
+          </div>
 
         </main>
         <SiteFooter />

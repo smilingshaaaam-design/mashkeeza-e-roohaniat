@@ -1,0 +1,11 @@
+.stage {
+  position: relative;
+  isolation: isolate;
+  background: #d7a251 url('/images/card-golden-sand.webp') center / cover;
+}
+.cards { position: relative; z-index: 1; }
+.layers { display: contents; }
+.back, .front { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.back { z-index: 0; }
+.front { z-index: 2; }
+.grain { position: absolute; height: 1.5px; opacity: 0; border-radius: 50%; box-shadow: 0 0 1px #7b501e66; }
