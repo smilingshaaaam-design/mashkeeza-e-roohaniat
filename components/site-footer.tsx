@@ -1,83 +1,78 @@
 'use client'
 
-import Link from 'next/link'
-import Image from 'next/image'
+import type { CSSProperties, FormEvent } from 'react'
 import CmsText from '@/components/cms-text'
+import styles from './footer.module.css'
 
-const contactEmail = 'mashkeezaeroohaniat@gmail.com'
-const gmailComposeUrl = `https://mail.google.com/mail/u/0/?view=cm&fs=1&to=${encodeURIComponent(contactEmail)}`
+const links: [string, string, number, number, number, number][] = [
+  ["اسم اعظم", "/#topic-ism-azam", 54.0, 272.0, 103.0, 13.0],
+  ["علم جفر", "/#topic-jafar", 54.0, 285.0, 103.0, 13.0],
+  ["علم الاعداد", "/#topic-adad", 54.0, 298.0, 103.0, 13.0],
+  ["علم نجوم", "/#topic-nujoom", 54.0, 311.0, 103.0, 13.0],
+  ["دست شناسی", "/#topic-dast-shanasi", 54.0, 324.0, 103.0, 13.0],
+  ["ورد و وظائف", "/#topic-wazaif", 54.0, 337.0, 103.0, 13.0],
+  ["تعویذات و طلسمات", "/#topic-taweez", 54.0, 350.0, 103.0, 13.0],
+  ["اسم اعظم کیلکولیٹر", "https://quran-analyzer.web.app/", 238.0, 272.0, 112.0, 15.5],
+  ["ابجد کیلکولیٹر", "https://quran-analyzer.web.app/", 238.0, 287.5, 112.0, 15.5],
+  ["علم الاعداد کیلکولیٹر", "https://quran-analyzer.web.app/", 238.0, 303.0, 112.0, 15.5],
+  ["قرآنی تجزیہ", "https://quran-analyzer.web.app/", 238.0, 318.5, 112.0, 15.5],
+  ["تمام روحانی ٹولز", "/#topic-nawaz", 238.0, 334.0, 112.0, 15.5],
+  ["علمی و تحقیقی مضامین", "/#published-articles", 397.0, 272.0, 133.0, 15.5],
+  ["روحانی کتب", "/#home-topic-cards", 397.0, 287.5, 133.0, 15.5],
+  ["اپنا مضمون ارسال کریں", "mailto:mashkeezaeroohaniat@gmail.com", 397.0, 303.0, 133.0, 15.5],
+  ["موضوع تجویز کریں", "mailto:mashkeezaeroohaniat@gmail.com", 397.0, 318.5, 133.0, 15.5],
+  ["About Us", "/about", 596.0, 272.0, 96.0, 15.5],
+  ["About the Founder", "/about", 596.0, 287.5, 96.0, 15.5],
+  ["Our Mission", "/about", 596.0, 303.0, 96.0, 15.5],
+  ["Contact Us", "/contact", 596.0, 318.5, 96.0, 15.5],
+  ["Email Us", "mailto:mashkeezaeroohaniat@gmail.com", 119.0, 389.0, 80.0, 18.0],
+  ["WhatsApp", "https://wa.me/393888288898", 119.0, 408.0, 90.0, 20.0],
+  ["Send Message", "/contact", 236.0, 393.0, 114.0, 24.0],
+  ["Facebook", "https://www.facebook.com/share/1BFMniSQRW/", 474.0, 390.0, 29.0, 31.0],
+  ["YouTube", "https://youtube.com/@mashkeezaeroohaniat", 513.0, 390.0, 31.0, 31.0],
+  ["WhatsApp", "https://wa.me/393888288898", 595.0, 390.0, 31.0, 31.0],
+  ["Privacy Policy", "/privacy-policy", 163.0, 442.0, 84.0, 17.0],
+  ["Disclaimer", "/disclaimer", 351.0, 442.0, 70.0, 17.0],
+  ["Cookie Settings", "/privacy-policy#cookie-information", 510.0, 442.0, 98.0, 17.0],
+]
+
+function area(x: number, y: number, w: number, h: number): CSSProperties {
+  return {
+    '--x': x / 768 * 100 + '%', '--y': y / 512 * 100 + '%',
+    '--w': w / 768 * 100 + '%', '--h': h / 512 * 100 + '%',
+    '--sx': 768 / w * 100 + '%', '--sy': 512 / h * 100 + '%',
+    '--bx': x / (768 - w) * 100 + '%', '--by': y / (512 - h) * 100 + '%',
+  } as CSSProperties
+}
+
+function requestSubscription(event: FormEvent<HTMLFormElement>) {
+  event.preventDefault()
+  const email = new FormData(event.currentTarget).get('email')
+  window.location.href = 'mailto:mashkeezaeroohaniat@gmail.com?subject=Newsletter%20subscription%20request&body=' +
+    encodeURIComponent('Please subscribe ' + email + ' to the newsletter.')
+}
 
 export function SiteFooter() {
   return (
-    <footer className="relative isolate">
-      <Image
-        src="/images/footer-city.png"
-        alt=""
-        fill
-        sizes="100vw"
-        className="-z-10 object-cover object-bottom"
-      />
-
-      <div className="absolute inset-x-0 top-0 -z-10 h-32 bg-gradient-to-b from-night to-transparent" />
-
-      <div className="flex min-h-72 items-end justify-center px-4 pt-14 pb-1 md:min-h-96 md:pb-2">
-        <div className="gold-frame-strong relative rounded-full bg-black/85 px-8 py-3 md:px-14">
-          <span
-            aria-hidden="true"
-            className="absolute top-1/2 -right-3 size-4 -translate-y-1/2 rotate-45 border border-gold bg-black"
-          />
-          <span
-            aria-hidden="true"
-            className="absolute top-1/2 -left-3 size-4 -translate-y-1/2 rotate-45 border border-gold bg-black"
-          />
-
-          <p className="gold-text text-lg leading-[2.2] md:text-2xl">
-            <CmsText
-              settingKey="site_footer"
-              fallback="مشکیزہ روحانیت — التماس دعا سید حسن شاہ"
-            />
-          </p>
-        </div>
-      </div>
-      <div className="relative bg-black/85 px-4 py-3 text-center text-amber-100">
-        <div dir="ltr" className="mb-2 flex justify-center gap-3">
-          <a href={`mailto:${contactEmail}`}
-            onClick={(event) => {
-              const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent)
-                || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)
-              if (!isMobile && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
+    <footer className={styles.footer} dir="ltr">
+      <div className={styles.sheet} role="img" aria-label="مشکیزہ روحانیت — التماس دعا سید حسن شاہ" />
+      <nav className={styles.links} aria-label="Footer">
+        <form onSubmit={requestSubscription} style={{display: 'contents'}}>
+          <input type="email" name="email" required aria-label="Email address" placeholder="Enter your email address" />
+          <button type="submit" title="Request subscription by email" style={area(455,212,91,25)}><span>Subscribe by email</span></button>
+        </form>
+        {links.map(([label, href, x, y, w, h]) => (
+          <a key={label + x} href={href} style={area(x,y,w,h)} aria-label={label}
+            target={href.startsWith('https:') ? '_blank' : undefined} rel={href.startsWith('https:') ? 'noopener noreferrer' : undefined}
+            onClick={label === 'Email Us' ? event => {
+              if (window.matchMedia('(pointer: fine)').matches && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
                 event.preventDefault()
-                window.open(gmailComposeUrl, '_blank', 'noopener,noreferrer')
+                window.open('https://mail.google.com/mail/u/0/?view=cm&fs=1&to=mashkeezaeroohaniat%40gmail.com', '_blank', 'noopener,noreferrer')
               }
-            }}
-            aria-label="جی میل پر پیغام لکھیں" title="Gmail" className="grid size-11 place-items-center rounded-full bg-white">
-            <svg viewBox="0 0 24 18" className="w-7" aria-hidden="true">
-              <path fill="#4285f4" d="M0 3h4v15H1a1 1 0 0 1-1-1Z"/><path fill="#34a853" d="M20 3h4v14a1 1 0 0 1-1 1h-3Z"/>
-              <path fill="#ea4335" d="M4 1l8 6 8-6v5l-8 6-8-6Z"/><path fill="#c5221f" d="M0 2a2 2 0 0 1 3-1.7L4 1v5L0 3Z"/><path fill="#fbbc04" d="M20 1l1-.7A2 2 0 0 1 24 2v1l-4 3Z"/>
-            </svg>
-          </a>
-          <a href="https://wa.me/393888288898" target="_blank" rel="noopener noreferrer" aria-label="واٹس ایپ پر رابطہ کریں" title="WhatsApp" className="grid size-11 place-items-center rounded-full bg-[#128c4a]">
-            <svg viewBox="0 0 24 24" className="size-8" aria-hidden="true"><path fill="none" stroke="white" strokeWidth="1.6" d="M12 2a9.5 9.5 0 0 0-8.2 14.3L2.3 22l5.8-1.5A9.5 9.5 0 1 0 12 2Z"/><path fill="white" d="M8 6c-1 0-2 1-2 2.5 0 3.4 6 9.1 9.4 8.4 1.2-.2 2.3-1.2 2.3-2.2l-2.9-1.5-1.2 1.3a9.5 9.5 0 0 1-4-3.5l1-1.4L9 6Z"/></svg>
-          </a>
-          <a href="https://www.facebook.com/share/1BFMniSQRW/" target="_blank" rel="noopener noreferrer" aria-label="ہمارا فیس بک پیج کھولیں" title="Facebook" className="grid size-11 place-items-center rounded-full bg-[#1877f2]">
-            <svg viewBox="0 0 24 24" className="size-8" aria-hidden="true"><path fill="white" d="M14 22v-9h3l.5-3H14V8c0-1 .3-1.6 1.7-1.6H18v-3a18 18 0 0 0-2.8-.2c-2.9 0-4.7 1.8-4.7 4.9V10H7.4v3h3.1v9Z"/></svg>
-          </a>
-          <a href="https://youtube.com/@mashkeezaeroohaniat?si=1cQ8uOP8TW66wMKi" target="_blank" rel="noopener noreferrer" aria-label="ہمارا یوٹیوب چینل کھولیں" title="YouTube" className="grid size-11 place-items-center rounded-full bg-white">
-            <svg viewBox="0 0 24 24" className="size-8" aria-hidden="true">
-              <rect x="1" y="4" width="22" height="16" rx="5" fill="#ff0000" />
-              <path d="M10 8.5v7l6-3.5z" fill="white" />
-            </svg>
-          </a>
-        </div>
-        <Link href="/about" lang="en" dir="ltr" className="mx-4 inline-block leading-loose underline underline-offset-4">About Us</Link>
-        <Link href="/contact" lang="en" dir="ltr" className="mx-4 inline-block leading-loose underline underline-offset-4">Contact Us</Link>
-        <Link href="/privacy-policy" lang="en" dir="ltr" className="mx-4 inline-block leading-loose underline underline-offset-4">Privacy Policy</Link>
-        <Link href="/disclaimer" lang="en" dir="ltr" className="mx-4 inline-block leading-loose underline underline-offset-4">Disclaimer</Link>
-        <Link href="/privacy-policy#cookie-information" lang="en" dir="ltr"
-          className="mx-auto mt-3 block w-fit font-sans text-sm underline underline-offset-4">
-          Cookie information
-        </Link>
-      </div>
+            } : undefined}><span>{label}</span></a>
+        ))}
+      </nav>
+      <p className={styles.credit} dir="rtl"><CmsText settingKey="site_footer" fallback="التماس دعا سید حسن شاہ" /></p>
     </footer>
   )
 }
