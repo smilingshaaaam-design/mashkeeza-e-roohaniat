@@ -1,6 +1,6 @@
 import Link from 'next/link'
 
-export const metadata = { title: 'Privacy Policy | Mashkeeza Ruhaniyat' }
+export const metadata = { title: 'Privacy Policy | Mashkeeza e Roohaniat' }
 
 export default function PrivacyPage() {
   return (
@@ -9,7 +9,7 @@ export default function PrivacyPage() {
       <article className="mt-6 space-y-5 leading-relaxed">
         <h1 className="gold-text text-3xl font-bold">Privacy Policy</h1>
         <p>Last updated 18 November 2026</p>
-        <p>Mashkeeza Ruhaniyat is operated by Syed Hassan Shah. We are responsible for how this website handles personal information. You can read our articles without creating an account or providing your name, email address, or phone number. For privacy questions or requests, you can reach us at <a className="underline" href="mailto:mashkeezaeroohaniat@gmail.com">mashkeezaeroohaniat@gmail.com</a>.</p>
+        <p>Mashkeeza e Roohaniat is operated by Syed Hassan Shah. We are responsible for how this website handles personal information. You can read our articles without creating an account or providing your name, email address, or phone number. For privacy questions or requests, you can reach us at <a className="underline" href="mailto:mashkeezaeroohaniat@gmail.com">mashkeezaeroohaniat@gmail.com</a>.</p>
         <h2 className="gold-text text-xl">Using the Ism-e-Azam calculator</h2>
         <p>The Ism-e-Azam calculator opens in a separate web app. It uses the name or other text you enter to calculate and display your result. The calculator does not save your entries or results, and we do not keep a history of your calculations.</p>
         <h2 className="gold-text text-xl">Contacting us</h2>
