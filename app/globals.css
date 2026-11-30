@@ -405,3 +405,37 @@ summary,
   background-size: 100% auto;
   background-repeat: repeat-y;
 }
+
+/* Seamless hero-to-cards join. Use the actual bottom of the original hero
+   at its existing responsive scale, then feather into the approved sand. */
+.deewan-home-main:has(> #home-topic-cards:not(:empty)) > section > div > div:has(> #hero-stage) > .bg-gradient-to-t {
+  display: none;
+}
+#home-topic-cards:not(:empty) {
+  position: relative;
+  isolation: isolate;
+  --hero-sand-height: 62.5vw;
+  --hero-sand-width: 147.3214286vw;
+}
+#home-topic-cards:not(:empty)::before {
+  content: '';
+  position: absolute;
+  inset-inline: 0;
+  top: -1px;
+  height: clamp(44px, 7vw, 120px);
+  z-index: -1;
+  pointer-events: none;
+  background-image: url('/images/desert-scene.png');
+  background-size: var(--hero-sand-width) var(--hero-sand-height);
+  background-position: center bottom;
+  background-repeat: no-repeat;
+  transform: scaleY(-1);
+  -webkit-mask-image: linear-gradient(to top, #000 0%, #000 7%, rgba(0,0,0,.6) 40%, transparent 100%);
+  mask-image: linear-gradient(to top, #000 0%, #000 7%, rgba(0,0,0,.6) 40%, transparent 100%);
+}
+@media (min-width: 768px) {
+  #home-topic-cards:not(:empty) {
+    --hero-sand-height: 50vw;
+    --hero-sand-width: 117.8571429vw;
+  }
+}
