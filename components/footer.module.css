@@ -30,3 +30,33 @@
 @media(max-width:650px){
   :global(div:has(> .deewan-home-main > #home-topic-cards:not(:empty))) > .footer .links {top:auto;}
 }
+
+/* Brand marks replace the small printed monochrome icons, not the artwork.
+   Existing link coordinates and footer dimensions remain unchanged. */
+.links .brandIcon,.links .contactIcon {
+  display:block;position:absolute;pointer-events:none;object-fit:contain;
+}
+.links .brandIcon {
+  width:3.05cqw;height:3.05cqw;left:50%;top:50%;
+  transform:translate(-50%,-50%);
+}
+.links .contactIcon {
+  width:2.65cqw;height:2.65cqw;left:1.82cqw;top:50%;
+  transform:translate(-50%,-50%);
+}
+.links .instagramBrand {
+  position:absolute;left:var(--x);top:var(--y);width:var(--w);height:var(--h);
+  pointer-events:none;
+}
+@media(max-width:650px){
+  .links .socialBrand,.links .contactBrand {
+    display:flex;align-items:center;justify-content:center;gap:8px;
+  }
+  .links .brandIcon,.links .contactIcon {
+    position:static;transform:none;width:25px;height:25px;flex:none;
+  }
+  .links .instagramBrand {
+    position:static;width:auto;height:auto;min-height:44px;
+    display:flex;align-items:center;justify-content:center;
+  }
+}
