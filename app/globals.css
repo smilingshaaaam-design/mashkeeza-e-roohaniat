@@ -470,3 +470,34 @@ div:has(> .deewan-home-main > #home-topic-cards:not(:empty)) > footer {
 #home-topic-cards:not(:empty)::after { animation-duration: 9.2s; }
 
 /* Production release: approved card sky and slow twinkling stars, 2026-11-30. */
+
+/* User-approved mashkeeza-sky-animated-preview(1).html: sampled original
+   night-sky pixels, with the original footer artwork and all live controls retained. */
+#home-topic-cards:not(:empty) {
+  background-color: #03061b;
+  background-blend-mode: normal, normal;
+  background-image:
+    linear-gradient(to bottom, #03061b 0%, #04091f 42%, #010b26 53%, rgba(1,11,38,.68) 63%, transparent 82%),
+    url("data:image/webp;base64,UklGRgwDAABXRUJQVlA4IAADAAAQGgCdASqsAIgAPsFapk6npSMvptYaKfAYCWkG+IkALjFj5h8ulsCaHBQrH9TUv3ZQfniAU8sF+YJ5O1wD9inHY+DU5w3t/owo8O3idf3GLlCfv2AQIxXXFnfrhMNFQ+bPDM+OSF/2Lgec/wVhOrScBzUmyb+2AHkic68IrdA4BqfEUMNHDqYnE0gOBsVBNz8I1Z1jVl92cPbDf5BAPrPsbs6q9mwgFMQp0PcW3lIsf1WgBB4UGGvkXlRqMFjxdHRCyURy5KPySxwlRXmjChoZov79IqT6QjAAAP7yqX4MttofYZFwGFiRCRb6+UUiell6yt3hvQKptvbdWD6KexWV+Kex4QRqPoBSbR0m0LToldkw09DYHxNapa8NTikDJghlgL4ISpgzQ3bftvkjZhTvz54aT3QVXcIxImcs2iowHsrkgB0BDLlrTjl1cItJTNK/STfZzSaQW8UsCMiLiEnPx3hdR2vKUFYK6H5rhxBd2qcB+ZsfH0NWfKYo0rGc4E+VH4FfDDCRAXbxBwEbITvridH5qEJDYk1FidvPGfJd/oPENTEAEVh7A7KC8eVxn9zYFDMOYxYehcf0U/brS+lexpKQSQoSbcwW1m/hSxe2oteBQ5xKybuQbeKiod15cifPdxqy1E7F2mXO3B4TrVDfyvQNbklIR8WjfYTXe/Kh6zkCwJ56wx4QfmwcbUfRwl+PU1GhtcY7WgTpkCWWcFTWpN+1gUXGMJc7u8Rd3IXZ0ZArFC8ZYIifNClrDOLfKqRTWrfw3B+6tEG/nkf2jz4P5wMNu1JYSX3wmKqXiFQJrCxtYL+GMVfCb1zZ4b56yKOUePUuGmV1Wllgn9O1NgaYXG3OM9yNAKfh8x03Ut8UoRD0if07gfs63dxVcDILYTHBRS0ji8g97CkDhD2KGJjERETd24rFDo7OUk/dRC6xthsHBQbhvuNRBT1Z7T63q4z5vSgxEAp3cc3pyRtoppw/cPd6m6mhUmqVF+F+fWw8GiLYDbWPELuGVzdPN9rGAAA=");
+  background-position: center top, center bottom;
+  background-size: 100% 100%, 100% 48%;
+  background-repeat: no-repeat;
+}
+div:has(> .deewan-home-main > #home-topic-cards:not(:empty)) > footer {
+  background: linear-gradient(to bottom, #041e4c, transparent 12%);
+}
+@keyframes approved-preview-twinkle {
+  0%, 15% { opacity: .08; }
+  65% { opacity: .95; }
+  100% { opacity: .3; }
+}
+#home-topic-cards:not(:empty)::before {
+  animation: approved-preview-twinkle 4.69s -5.55s ease-in-out infinite alternate;
+}
+#home-topic-cards:not(:empty)::after {
+  animation: approved-preview-twinkle 5.4s -2.7s ease-in-out infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) {
+  #home-topic-cards:not(:empty)::before,
+  #home-topic-cards:not(:empty)::after { animation: none; opacity: .65; }
+}
