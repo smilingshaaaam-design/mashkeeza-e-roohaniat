@@ -3,3 +3,29 @@
 @media(prefers-reduced-motion:reduce){.links :is(a,button){transition:none}.links :is(a,button):is(:hover,:focus-visible,:active){transform:none}}
 
 .credit {display:none}@media(max-width:650px){.credit{display:block;text-align:center;background:#efd093;color:#43260d;padding:12px}}
+
+/* Homepage: retain the entire supplied moon, sky, arch and lantern scene.
+   Overlay only the old decorative header; the full-width original parchment,
+   links and newsletter form remain intact. */
+:global(div:has(> .deewan-home-main > #home-topic-cards:not(:empty))) > .footer {
+  --approved-join-offset:9.5vw;
+  padding-top:var(--approved-join-offset);
+}
+:global(div:has(> .deewan-home-main > #home-topic-cards:not(:empty))) > .footer::before {
+  content:"";
+  position:absolute;
+  z-index:1;
+  pointer-events:none;
+  top:0;left:0;right:0;
+  aspect-ratio:852 / 172;
+  background:url('/images/approved-footer-sky.svg') center top / 100% 100% no-repeat;
+  mask-image:linear-gradient(to bottom,#000 0%,#000 85%,transparent 100%);
+}
+:global(div:has(> .deewan-home-main > #home-topic-cards:not(:empty))) > .footer .sheet { mask:none; }
+:global(div:has(> .deewan-home-main > #home-topic-cards:not(:empty))) > .footer .links {
+  top:var(--approved-join-offset);
+  z-index:2;
+}
+@media(max-width:650px){
+  :global(div:has(> .deewan-home-main > #home-topic-cards:not(:empty))) > .footer .links {top:auto;}
+}
