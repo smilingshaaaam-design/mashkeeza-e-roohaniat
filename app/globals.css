@@ -395,3 +395,13 @@ summary,
 
 /* Curved manuscript lettering remains Unicode SVG text. */
 .ms-curve-svg{display:block;overflow:visible;user-select:text;-webkit-user-select:text;pointer-events:auto}.ms-curve-svg text{font-family:inherit;font-weight:inherit;user-select:text;-webkit-user-select:text}
+
+
+/* Homepage cards only: approved golden-sand continuation. */
+#home-topic-cards:not(:empty) {
+  background-color: #b97836;
+  background-image: url('/images/cards-sand.svg');
+  background-position: center top;
+  background-size: 100% auto;
+  background-repeat: repeat-y;
+}
