@@ -58,6 +58,7 @@ export function usePublishedArticles() {
 export function ArticleBrowser() {
   const { articles, status } = usePublishedArticles()
   const [hash, setHash] = useState('')
+  const [readerChoice, setReaderChoice] = useState<{id:string; mode:'premium'|'scroll'} | null>(null)
   useEffect(() => {
     const update = () => setHash(window.location.hash)
     update()
@@ -67,8 +68,12 @@ export function ArticleBrowser() {
   const selected = articles.find(item => hash === '#article-' + encodeURIComponent(item.id))
   if (!hash.startsWith('#article-')) return null
   if (!selected) return <p role="status" className="relative z-20 p-6 text-center text-amber-100">{status === 'loading' ? 'مضمون لوڈ ہو رہا ہے…' : 'مضمون دستیاب نہیں ہے۔'}</p>
-  return <section dir="rtl" aria-label={selected.title} className={`relative z-20 mx-auto w-full py-5 ${isPremiumParchment(selected.body) ? "premium-reader-shell" : "max-w-5xl px-4"}`}>
-    {isPremiumParchment(selected.body) ? <PremiumParchment key={selected.id} item={selected} /> : isMagicalScrollEnabled(selected.use_magical_scroll) ? <MagicalScroll key={selected.id} article={selected} /> : (
+  const premium = isPremiumParchment(selected.body)
+  const scroll = isMagicalScrollEnabled(selected.use_magical_scroll)
+  const showPremium = premium && (!scroll || readerChoice?.id !== selected.id || readerChoice.mode === 'premium')
+  return <section dir="rtl" aria-label={selected.title} className={`relative z-20 mx-auto w-full py-5 ${showPremium ? "premium-reader-shell" : "max-w-5xl px-4"}`}>
+    {premium && scroll && <nav aria-label="مطالعے کا انداز" className="relative z-30 mx-auto my-3 flex max-w-xl flex-wrap justify-center gap-2 text-sm"><button type="button" aria-pressed={showPremium} onClick={() => setReaderChoice({id:selected.id,mode:"premium"})} className={`rounded-lg border border-amber-500 px-4 py-2 ${showPremium ? "bg-amber-200 text-amber-950" : "bg-slate-950 text-amber-100"}`}>قدیم رقعہ</button><button type="button" aria-pressed={!showPremium} onClick={() => setReaderChoice({id:selected.id,mode:"scroll"})} className={`rounded-lg border border-amber-500 px-4 py-2 ${!showPremium ? "bg-amber-200 text-amber-950" : "bg-slate-950 text-amber-100"}`}>متحرک طومار</button></nav>}
+    {showPremium ? <PremiumParchment key={selected.id} item={selected} /> : isMagicalScrollEnabled(selected.use_magical_scroll) ? <MagicalScroll key={selected.id} article={selected} /> : (
                 <article
                   className="relative isolate min-h-[320px] overflow-hidden rounded-xl"
                   style={articleBackgroundStyle(selected)}
