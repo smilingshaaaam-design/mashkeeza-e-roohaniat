@@ -28,14 +28,14 @@ function safeNodes(root: ParentNode, floatingObjects = false, bookMode = false):
       const width = Number(el.getAttribute("width"));
       const height = Number(el.getAttribute("height"));
       const align = el.getAttribute("data-align") || "center";
-      const validWidth = Number.isInteger(width) && width >= 20 && width <= 2000 ? width : undefined;
-      const validHeight = Number.isInteger(height) && height >= 20 && height <= 2000 ? height : undefined;
+      const validWidth = Number.isInteger(width) && width >= 1 && width <= 2000 ? width : undefined;
+      const validHeight = Number.isInteger(height) && height >= 1 && height <= 2000 ? height : undefined;
       const bounded = (name: string, min: number, max: number, fallback: number) => {
         const raw = el.getAttribute(name);
         const n = raw === null ? fallback : Number(raw);
         return Number.isInteger(n) && n >= min && n <= max ? n : fallback;
       };
-      const percent = bounded("data-size", 2, 100, 0);
+      const percent = bounded("data-size", 1, 100, 0);
       const x = bounded("data-x", 0, 100, 50);
       const effect = el.getAttribute("data-effect") || "original";
       const opacity = bounded("data-opacity", 30, 100, 100) / 100;
@@ -49,7 +49,7 @@ function safeNodes(root: ParentNode, floatingObjects = false, bookMode = false):
         display: align === "inline" ? "inline-block" : "block",
         float: wrapped ? align : undefined,
         clear: align === "center" || free ? "both" : undefined,
-        margin: align === "left" ? "0.35em 0.65em 0.35em 0" : align === "right" ? "0.35em 0 0.35em 0.65em" : align === "inline" ? "0 .25em" : "0.6em auto",
+        margin: align === "left" ? "0.35em 0.65em 0.35em 0" : align === "right" ? "0.35em 0 0.35em 0.65em" : align === "inline" ? "0 .12em" : "0.6em auto",
         marginLeft: free ? ((100 - percent) * x / 100) + "%" : undefined,
         marginRight: free ? ((100 - percent) * (100 - x) / 100) + "%" : undefined,
         objectFit: "contain",
