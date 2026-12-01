@@ -2,6 +2,7 @@
 
 import { useEffect, useLayoutEffect, useImperativeHandle, type Ref, type CSSProperties, useRef, useState } from 'react'
 import { isMagicalScrollEnabled } from './magical-scroll'
+import { isPremiumParchment } from './premium-parchment-settings'
 import { Starfield } from './magic/starfield'
 import { ArticleRichBody } from './article-rich-body'
 import { ManuscriptTextLayer, readManuscriptText, readManuscriptImages } from './manuscript-text-objects'
@@ -712,7 +713,7 @@ export function ManuscriptBook({ topic, cards, topics, menuItems, hash, navigati
         <div className={'deewan-columns ' + (card ? 'printed-text' : 'printed-index')}>
           {card ? entry ? <>
             <div data-book-source hidden aria-hidden="true">{!isBismillahBookTitle(entry.title || card.label) && <h3 className="book-article-heading">{entry.title || card.label}</h3>}
-              {isMagicalScrollEnabled(entry.use_magical_scroll) && <a href={card.href}>متحرک طومار میں پڑھیں</a>}
+              {(isMagicalScrollEnabled(entry.use_magical_scroll) || isPremiumParchment(entry.body)) && <a href={card.href}>{isPremiumParchment(entry.body) ? "دیگر انداز میں پڑھیں" : "متحرک طومار میں پڑھیں"}</a>}
               {entry.excerpt && <p>{entry.excerpt}</p>}<ArticleRichBody body={entry.body} floatingObjects bookMode />
             </div><div data-book-target style={{display:'contents'}}/>
           </> : <><h3>{card.label}</h3>{failed ? <button onClick={() => setAttempt(v => v + 1)}>دوبارہ کوشش کریں</button> : <p role="status">{entries ? 'یہ تحریر دستیاب نہیں ہے۔' : 'تحریر لوڈ ہو رہی ہے…'}</p>}</> : <>{mainIndex ? <h2 className="book-main-index-title">مرکزی فہرست</h2> : <h2>{topic.label}</h2>}
