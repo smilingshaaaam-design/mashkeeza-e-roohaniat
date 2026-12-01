@@ -35,7 +35,7 @@ function safeNodes(root: ParentNode, floatingObjects = false, bookMode = false):
         const n = raw === null ? fallback : Number(raw);
         return Number.isInteger(n) && n >= min && n <= max ? n : fallback;
       };
-      const percent = bounded("data-size", 10, 100, 0);
+      const percent = bounded("data-size", 2, 100, 0);
       const x = bounded("data-x", 0, 100, 50);
       const effect = el.getAttribute("data-effect") || "original";
       const opacity = bounded("data-opacity", 30, 100, 100) / 100;
