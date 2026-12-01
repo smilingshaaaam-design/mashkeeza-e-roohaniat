@@ -408,3 +408,22 @@ summary,
 div:has(> .deewan-home-main > #home-topic-cards:not(:empty)) > footer {
   background:#03061b;
 }
+
+body [data-ms-color]{color:var(--ms-selected-color)!important}
+body [data-ms-highlight]{background-color:var(--ms-selected-highlight)!important}
+
+main.max-w-3xl article {color:var(--workspace-reader-color,inherit);font-size:var(--workspace-reader-size,revert-layer)}
+
+[data-ms-columns="1"]{column-count:1}
+[data-ms-columns="2"]{column-count:2}
+[data-ms-columns="3"]{column-count:3}
+[data-ms-after="0"]{margin-block-end:0em}
+[data-ms-after="1"]{margin-block-end:1em}
+[data-ms-after="2"]{margin-block-end:2em}
+[data-ms-after="3"]{margin-block-end:3em}
+[data-ms-after="4"]{margin-block-end:4em}
+[data-ms-inset="0"]{padding-inline:0%}
+[data-ms-inset="5"]{padding-inline:5%}
+[data-ms-inset="10"]{padding-inline:10%}
+[data-ms-inset="15"]{padding-inline:15%}
+[data-ms-inset="20"]{padding-inline:20%}

@@ -463,6 +463,12 @@ export function MainNav() {
       ? [{ ...item, id: item.id + '-book-content', children: undefined }] : []
     return { ...item, href: '#topic-book-' + encodeURIComponent(item.id), children: [...ownLink, ...children] }
   })
+  const bookShelf = bookTopics.find(section => section.id === 'published-articles')
+  if (bookShelf) {
+    const assigned = new Set(bookTopics.flatMap(section => bookEntries(section.children ?? []).map(child => publishedForHref(child.href)?.id)))
+    const extra = published.filter(entry => entry.content_type === 'page' && !assigned.has(entry.id) && entry.body?.includes('<!--mashkeeza-premium-parchment-v1-->') && !outsideBook('/pages/?slug=' + entry.slug))
+    bookShelf.children = [...(bookShelf.children ?? []), ...extra.map(entry => ({id: 'page-' + entry.id, label: entry.title, href: '/pages/?slug=' + encodeURIComponent(entry.slug || '')}))]
+  }
   const topic = bookTopics.find(item => item.href === activeHash.split('/')[0])
   const cards = [...new Map(bookEntries(topic?.children ?? []).filter(item => !outsideBook(item.href)).map(item => [item.href, item])).values()]
 

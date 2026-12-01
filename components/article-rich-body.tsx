@@ -4,7 +4,7 @@ import React, { useMemo } from "react";
 import { manuscriptFontLinks } from "./manuscript-fonts";
 import { RICH_MARKER } from "./article-rich-editor";
 
-const TAGS = new Set(["DIV", "P", "BR", "STRONG", "B", "EM", "I", "U", "H2", "H3", "UL", "OL", "LI", "BLOCKQUOTE", "A", "IMG", "SPAN", "H4", "HR"]);
+const TAGS = new Set(["DIV", "P", "BR", "SUP", "SUB", "STRONG", "B", "EM", "I", "U", "H2", "H3", "UL", "OL", "LI", "BLOCKQUOTE", "A", "IMG", "SPAN", "H4", "HR"]);
 
 function safeNodes(root: ParentNode, floatingObjects = false, bookMode = false): React.ReactNode[] {
   return Array.from(root.childNodes).map((node, i): React.ReactNode => {
@@ -74,7 +74,7 @@ function safeNodes(root: ParentNode, floatingObjects = false, bookMode = false):
       if (Object.keys(layout).length) props.style = layout;
     }
     if (["p","div","span","h2","h3","h4","blockquote","li"].includes(tag)) {
-      const choices: Record<string, string[]> = {"data-ms-font":["nastaliq","gulzar","naskh","system","amiri","aref-ruqaa","aref-ruqaa-ink","scheherazade","lateef","harmattan","noto-sans-arabic","noto-kufi-arabic","markazi","mirza","katibeh","rakkas","lalezar","reem-kufi","reem-kufi-ink","reem-kufi-fun","cairo","tajawal","ibm-plex-arabic","vazirmatn"],"data-ms-heading":["royal","gold","ink","rule","plain"],"data-ms-ink":["ancient","faded","gold","maroon","normal"],"data-ms-align":["right","center","left","justify"]};
+      const choices: Record<string, string[]> = {"dir": ["rtl", "ltr", "auto"], "data-ms-columns": ["1", "2", "3"], "data-ms-after": ["0", "1", "2", "3", "4"], "data-ms-inset": ["0", "5", "10", "15", "20"],"data-ms-font":["nastaliq","gulzar","naskh","system","amiri","aref-ruqaa","aref-ruqaa-ink","scheherazade","lateef","harmattan","noto-sans-arabic","noto-kufi-arabic","markazi","mirza","katibeh","rakkas","lalezar","reem-kufi","reem-kufi-ink","reem-kufi-fun","cairo","tajawal","ibm-plex-arabic","vazirmatn"],"data-ms-heading":["royal","gold","ink","rule","plain"],"data-ms-ink":["ancient","faded","gold","maroon","normal"],"data-ms-align":["right","center","left","justify"]};
       for (const [name, values] of Object.entries(choices)) {
         const value = el.getAttribute(name);
         if (value && values.includes(value)) props[name] = value;
@@ -89,8 +89,8 @@ function safeNodes(root: ParentNode, floatingObjects = false, bookMode = false):
       if(el.hasAttribute("data-ms-italic"))layout.fontStyle=el.getAttribute("data-ms-italic")==="1"?"italic":"normal";
       const underline=el.getAttribute("data-ms-underline"),strike=el.getAttribute("data-ms-strike");
       if(underline!==null||strike!==null)layout.textDecoration=[underline==="1"?"underline":"",strike==="1"?"line-through":""].filter(Boolean).join(" ")||"none";
-      if(ink&&/^#[0-9a-f]{6}$/i.test(ink))layout.color=ink;
-      if(highlight&&(/^#[0-9a-f]{6}$/i.test(highlight)||highlight==="transparent"))layout.backgroundColor=highlight;
+      if(ink&&/^#[0-9a-f]{6}$/i.test(ink)){layout.color=ink;props["data-ms-color"]=ink;Object.assign(layout,{"--ms-selected-color":ink});}
+      if(highlight&&(/^#[0-9a-f]{6}$/i.test(highlight)||highlight==="transparent")){layout.backgroundColor=highlight;props["data-ms-highlight"]=highlight;Object.assign(layout,{"--ms-selected-highlight":highlight});}
       if (Object.keys(layout).length) props.style = layout;
     }
     if (tag === "span" && el.getAttribute("data-ms-object") === "text") {

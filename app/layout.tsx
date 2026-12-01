@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from 'next'
 import { Gulzar, Noto_Nastaliq_Urdu } from 'next/font/google'
-import { SparkleCursor } from '@/components/magic/sparkle-cursor'
+import { WebsiteOptions } from '@/components/site-customization'
 import './globals.css'
 
 const nastaliq = Noto_Nastaliq_Urdu({
@@ -69,8 +69,7 @@ export default function RootLayout({
       className={`${nastaliq.variable} ${gulzar.variable} bg-night`}
     >
       <body className="font-urdu antialiased bg-night text-gold-light">
-        {children}
-        <SparkleCursor />
+        <WebsiteOptions>{children}</WebsiteOptions>
       </body>
     </html>
   )
