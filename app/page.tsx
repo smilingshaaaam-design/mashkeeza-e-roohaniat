@@ -1,4 +1,4 @@
-import Image from 'next/image'
+import { OptionGate, SceneImage } from '@/components/site-customization'
 import { ArticleBrowser } from '@/components/article-browser'
 import { SiteHeader } from '@/components/site-header'
 import { VisualCmsProvider } from '@/components/visual-cms'
@@ -34,14 +34,14 @@ export default function HomePage() {
           <SiteHeader />
         </div>
         <EditAwareMagic kind="smoke" />
-        <ShootingStars />
-        <ShootingStars scope="cards" />
+        <OptionGate name="skyMeteors"><ShootingStars /></OptionGate>
+        <OptionGate name="cardMeteors"><ShootingStars scope="cards" /></OptionGate>
         <main className="deewan-home-main relative z-0 flex-1">
           <section aria-label="روحانی منظر" className="relative -mt-2">
             <div className="relative w-full min-h-[62.5vw] overflow-visible md:min-h-[50vw]">
               <div className="absolute inset-x-0 top-0 z-0 h-[62.5vw] overflow-hidden md:h-[50vw]">
                 <div id="hero-stage" className="absolute inset-y-0 left-1/2 aspect-[1584/672] h-full -translate-x-1/2 [container-type:inline-size]">
-                  <Image src="/images/desert-scene.png" alt="صحرا میں روشن قدیم کتابیں، جادوئی چراغ اور سنہری روشنی کا دریا" fill sizes="(min-width: 768px) 118vw, 148vw" className="object-cover" />
+                  <SceneImage name="desertImage" src="/images/desert-scene.png" alt="صحرا میں روشن قدیم کتابیں، جادوئی چراغ اور سنہری روشنی کا دریا" fill sizes="(min-width: 768px) 118vw, 148vw" className="object-cover" />
                   <EditAwareMagic kind="stars" />
                   <EditAwareMagic kind="mashk" />
                 </div>

@@ -1,14 +1,16 @@
 'use client'
 
+import { useSiteOptions } from './site-customization'
 import type { FormEvent } from 'react'
 
 export default function ContactEmailForm() {
+  const options = useSiteOptions()
   function openDraft(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
     const fields = new FormData(event.currentTarget)
     const subject = encodeURIComponent(String(fields.get('subject')).trim())
     const body = encodeURIComponent(String(fields.get('message')).trim() + '\n\n' + String(fields.get('email')).trim())
-    window.location.href = 'mailto:mashkeezaeroohaniat@gmail.com?subject=' + subject + '&body=' + body
+    window.location.href = 'mailto:' + (options.mailbox || 'mashkeezaeroohaniat@gmail.com') + '?subject=' + subject + '&body=' + body
   }
 
   return (

@@ -188,3 +188,7 @@
 }
 
 .strip + .grid { margin-top: clamp(10px, 1.4vw, 20px); }
+
+.grid{gap:var(--workspace-card-gap,var(--card-gap))}
+.title,.batch .title{color:var(--workspace-gallery-color,inherit)}
+:global(html[data-gallery-size]) .title{font-size:var(--workspace-gallery-size)}

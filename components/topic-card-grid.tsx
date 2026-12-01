@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, type CSSProperties } from 'react'
+import { useSiteOptions } from './site-customization'
 import { createPortal } from 'react-dom'
 import type { NavItem } from './main-nav'
 import { CMS_API, useVisualCms } from './visual-cms'
@@ -12,6 +13,8 @@ const artwork = new Set([
 ])
 
 export function TopicCardGrid({ items, showGrid, openMenu, turnToCard }: { turnToCard: (href: string) => boolean; items: NavItem[], showGrid: boolean, openMenu: (id: string) => void }) {
+  const options = useSiteOptions()
+  const interval = Number(options.stripSpeed || 5) * 1000
   const cms = useVisualCms()
   const [published, setPublished] = useState(emptyGallery)
   const [paused, setPaused] = useState(false)
@@ -32,7 +35,7 @@ export function TopicCardGrid({ items, showGrid, openMenu, turnToCard }: { turnT
   const cards = [...defaults, ...settings.added].filter(c => !settings.hidden.includes(c.id))
     .map(c => ({ ...c, ...settings.changes[c.id], id: c.id }))
     .filter(c => c.label && safeCardUrl(c.href) && safeCardUrl(c.image, true))
-  const featured = cards.filter(c => c.featured)
+  const featured = options.stripVisible === 'off' ? [] : cards.filter(c => c.featured)
   const repeats = featured.length ? Math.ceil(9 / featured.length) : 0
   const viewport = useRef<HTMLDivElement>(null)
   const interacting = useRef(false)
@@ -59,14 +62,14 @@ export function TopicCardGrid({ items, showGrid, openMenu, turnToCard }: { turnT
           el.matches(':focus-within') || (window.matchMedia('(hover: hover)').matches && el.matches(':hover'))) {
         position = el.scrollLeft
       } else if (cycle) {
-        position = cycle + ((position + cycle * elapsed / (featured.length * repeats * 5000)) % cycle)
+        position = cycle + ((position + cycle * elapsed / (featured.length * repeats * interval)) % cycle)
         el.scrollLeft = position
       }
       frame = requestAnimationFrame(tick)
     }
     frame = requestAnimationFrame(tick)
     return () => { cancelAnimationFrame(frame); resize.disconnect() }
-  }, [featured.length, repeats, paused])
+  }, [featured.length, repeats, paused, interval])
   function endSwipe() {
     interacting.current = false
     resumeAt.current = performance.now() + 900

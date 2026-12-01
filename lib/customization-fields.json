@@ -1,0 +1,856 @@
+[
+  {
+    "group": "About",
+    "key": "about-b0117b9ef1",
+    "label": "صفحۂ اول",
+    "type": "copy",
+    "default": "صفحۂ اول"
+  },
+  {
+    "group": "About",
+    "key": "about-27288186ba",
+    "label": "ہمارے بارے میں",
+    "type": "copy",
+    "default": "ہمارے بارے میں"
+  },
+  {
+    "group": "About",
+    "key": "about-9c00388022",
+    "label": "مشکیزہ روحانیت پر ہم اسمائے الٰہی، علمِ جفر، حسابِ ابجد",
+    "type": "copy",
+    "default": "مشکیزہ روحانیت پر ہم اسمائے الٰہی، علمِ جفر، حسابِ ابجد، علمُ الاعداد، علمِ نجوم، دست شناسی، تعویذات، طلسمات اور اوراد و وظائف سے متعلق مضامین سادہ اور رواں اردو میں پیش کرتے ہیں۔ ہمارا مقصد یہ ہے کہ جو قاری پہلی بار ان موضوعات کا مطالعہ کرے، وہ بھی کسی اصطلاح کا مفہوم، کسی روایت کا پس منظر اور کسی حساب کا طریقہ آسان مثالوں کی مدد سے سمجھ سکے۔"
+  },
+  {
+    "group": "About",
+    "key": "about-0f8e028833",
+    "label": "مشکیزہ روحانیت",
+    "type": "copy",
+    "default": "مشکیزہ روحانیت"
+  },
+  {
+    "group": "About",
+    "key": "about-7800c348c8",
+    "label": "کا نام ہم نے ایک خاص نسبت اور نیت سے چنا ہے۔ جس طرح پان",
+    "type": "copy",
+    "default": " کا نام ہم نے ایک خاص نسبت اور نیت سے چنا ہے۔ جس طرح پانی سے بھرا مشکیزہ کسی پیاسے کی پیاس بجھانے کا ذریعہ بنتا ہے، اسی طرح ہماری خواہش ہے کہ علم کے پیاسے یہاں سے اپنی جستجو کے مطابق فیض پائیں۔ ہماری دعا ہے کہ اللہ تعالیٰ حضرت عباس علمدارؑ کے مشکیزے کے صدقے اس کاوش کو قبول فرمائے، اسے ضرورت مندوں کے لیے آسانی کا وسیلہ بنائے اور ان کی جائز حاجات پوری فرمائے۔"
+  },
+  {
+    "group": "About",
+    "key": "about-eb31ca51f5",
+    "label": "ہم نے اپنے گرد و پیش میں دیکھا ہے کہ کس طرح بعض لوگ معم",
+    "type": "copy",
+    "default": "ہم نے اپنے گرد و پیش میں دیکھا ہے کہ کس طرح بعض لوگ معمولی سی واقفیت کی بنا پر روحانی رہنمائی کے بڑے بڑے دعوے کرتے ہیں۔ کوئی دل میں پہلے سے موجود اندیشے کو یقین میں بدل دیتا ہے، تو کوئی مشکل کے فوری حل کا وعدہ کرکے پریشان حال لوگوں سے رقم وصول کرتا ہے۔ آزمائش میں گھرے انسان کو تنکے کا سہارا بھی غنیمت معلوم ہوتا ہے۔ ایسے وقت میں جھوٹے عامل کی بات پر بھروسا کر لینا آسان ہوتا ہے۔ ہماری کوشش ہے کہ جو شخص رہنمائی کی تلاش میں یہاں آئے، اسے اپنے سوال کو سمجھنے، کسی دعوے کی بنیاد جانچنے اور اطمینان سے فیصلہ کرنے میں مدد ملے۔"
+  },
+  {
+    "group": "About",
+    "key": "about-1a3a34a5c0",
+    "label": "اسی لیے ہم کسی آیت، دعا یا کتاب سے عبارت نقل کرتے وقت ا",
+    "type": "copy",
+    "default": "اسی لیے ہم کسی آیت، دعا یا کتاب سے عبارت نقل کرتے وقت اس کا حوالہ دینے کا اہتمام کرتے ہیں۔ اہلِ علم و فن نے برسوں کے مطالعے، ریاضت اور تجربے سے جو طریقے اخذ کیے ہیں، انہیں بیان کرتے ہوئے ہماری کوشش ہوتی ہے کہ قاری جان سکے کہ یہ طریقہ کس سے منقول ہے اور اس کا پس منظر کیا ہے۔ جہاں کسی قول کی نسبت یا کسی عمل کی اصل معلوم نہ ہو، وہاں اپنی معلومات کی حد صاف بتانا بھی ہم اپنی ذمہ داری سمجھتے ہیں۔"
+  },
+  {
+    "group": "About",
+    "key": "about-49b8b66e85",
+    "label": "اللہ تعالیٰ ہمیں دیانت کے ساتھ علم بانٹنے کی توفیق عطا ",
+    "type": "copy",
+    "default": "اللہ تعالیٰ ہمیں دیانت کے ساتھ علم بانٹنے کی توفیق عطا فرمائے، ہمارے قارئین کے لیے یہ کاوش نفع کا ذریعہ بنائے اور ہم سب کو علمِ نافع، عملِ صالح اور دنیا و آخرت کی کامیابی نصیب فرمائے۔ آمین۔"
+  },
+  {
+    "group": "About",
+    "key": "about-d9426ddc65",
+    "label": "مشکیزہ روحانیت — التماسِ دعا، سید شاہ",
+    "type": "copy",
+    "default": "مشکیزہ روحانیت — التماسِ دعا، سید شاہ"
+  },
+  {
+    "group": "Contact",
+    "key": "contact-b0117b9ef1",
+    "label": "صفحۂ اول",
+    "type": "copy",
+    "default": "صفحۂ اول"
+  },
+  {
+    "group": "Contact",
+    "key": "contact-11f96b9caf",
+    "label": "رابطہ کریں",
+    "type": "copy",
+    "default": "رابطہ کریں"
+  },
+  {
+    "group": "Contact",
+    "key": "contact-007c94776a",
+    "label": "سوال یا معلومات کے لیے ہمیں فون کریں یا واٹس ایپ پر پیغ",
+    "type": "copy",
+    "default": "سوال یا معلومات کے لیے ہمیں فون کریں یا واٹس ایپ پر پیغام بھیجیں۔"
+  },
+  {
+    "group": "Contact",
+    "key": "contact-636e5280c7",
+    "label": "موبائل:",
+    "type": "copy",
+    "default": "موبائل: "
+  },
+  {
+    "group": "Contact",
+    "key": "contact-20ecd3a3c4",
+    "label": "0039 3888 2888 98",
+    "type": "copy",
+    "default": "0039 3888 2888 98"
+  },
+  {
+    "group": "Contact",
+    "key": "contact-ca8ae4f81f",
+    "label": "واٹس ایپ:",
+    "type": "copy",
+    "default": "واٹس ایپ: "
+  },
+  {
+    "group": "Contact",
+    "key": "contact-269261147d",
+    "label": "ای میل:",
+    "type": "copy",
+    "default": "ای میل: "
+  },
+  {
+    "group": "Contact",
+    "key": "contact-0f9ad00367",
+    "label": "mashkeezaeroohaniat@gmail.com",
+    "type": "copy",
+    "default": "mashkeezaeroohaniat@gmail.com"
+  },
+  {
+    "group": "Privacy Policy",
+    "key": "privacy-policy-70f8bb9a8a",
+    "label": "Home",
+    "type": "copy",
+    "default": "Home"
+  },
+  {
+    "group": "Privacy Policy",
+    "key": "privacy-policy-9db108ba6b",
+    "label": "Privacy Policy",
+    "type": "copy",
+    "default": "Privacy Policy"
+  },
+  {
+    "group": "Privacy Policy",
+    "key": "privacy-policy-6c070349d8",
+    "label": "Last updated 18 November 2026",
+    "type": "copy",
+    "default": "Last updated 18 November 2026"
+  },
+  {
+    "group": "Privacy Policy",
+    "key": "privacy-policy-3e6b62cd1f",
+    "label": "Mashkeeza e Roohaniat is operated by Syed Hassan Shah. ",
+    "type": "copy",
+    "default": "Mashkeeza e Roohaniat is operated by Syed Hassan Shah. We are responsible for how this website handles personal information. You can read our articles without creating an account or providing your name, email address, or phone number. For privacy questions or requests, you can reach us at "
+  },
+  {
+    "group": "Privacy Policy",
+    "key": "privacy-policy-0f9ad00367",
+    "label": "mashkeezaeroohaniat@gmail.com",
+    "type": "copy",
+    "default": "mashkeezaeroohaniat@gmail.com"
+  },
+  {
+    "group": "Privacy Policy",
+    "key": "privacy-policy-3a52ce7809",
+    "label": ".",
+    "type": "copy",
+    "default": "."
+  },
+  {
+    "group": "Privacy Policy",
+    "key": "privacy-policy-84d5ce974c",
+    "label": "Using the Ism-e-Azam calculator",
+    "type": "copy",
+    "default": "Using the Ism-e-Azam calculator"
+  },
+  {
+    "group": "Privacy Policy",
+    "key": "privacy-policy-bfbd6c3c5e",
+    "label": "The Ism-e-Azam calculator opens in a separate web app. ",
+    "type": "copy",
+    "default": "The Ism-e-Azam calculator opens in a separate web app. It uses the name or other text you enter to calculate and display your result. The calculator does not save your entries or results, and we do not keep a history of your calculations."
+  },
+  {
+    "group": "Privacy Policy",
+    "key": "privacy-policy-326bb4acce",
+    "label": "Contacting us",
+    "type": "copy",
+    "default": "Contacting us"
+  },
+  {
+    "group": "Privacy Policy",
+    "key": "privacy-policy-fcafa643e1",
+    "label": "Contacting us is optional. If you use the website’s con",
+    "type": "copy",
+    "default": "Contacting us is optional. If you use the website’s contact form, it opens a draft in your email app containing the email address, subject, and message you entered. The website does not store a copy of the form. We receive your message only when you send it from your email app. If you contact us through WhatsApp, we receive your message and can see the phone number associated with it."
+  },
+  {
+    "group": "Privacy Policy",
+    "key": "privacy-policy-ab74d9df19",
+    "label": "We treat your correspondence as private. We use the det",
+    "type": "copy",
+    "default": "We treat your correspondence as private. We use the details you send to understand your enquiry, reply, and follow up on the same matter. Our legal basis for answering general enquiries is our legitimate interest in responding to people who contact us. If you request a quotation or ask us to arrange a paid service, we use the relevant details to take the steps you request before entering into an agreement."
+  },
+  {
+    "group": "Privacy Policy",
+    "key": "privacy-policy-5d0ac6f94d",
+    "label": "Messages you send may remain in our email or messaging ",
+    "type": "copy",
+    "default": "Messages you send may remain in our email or messaging account while we handle your enquiry, complete any related follow-up, or resolve a dispute. Where the law requires us to retain a particular record, we keep it for the applicable period."
+  },
+  {
+    "group": "Privacy Policy",
+    "key": "privacy-policy-1ba5725f5c",
+    "label": "Website hosting",
+    "type": "copy",
+    "default": "Website hosting"
+  },
+  {
+    "group": "Privacy Policy",
+    "key": "privacy-policy-71774c0cc9",
+    "label": "Cloudflare hosts our website. When you open a page, you",
+    "type": "copy",
+    "default": "Cloudflare hosts our website. When you open a page, your browser sends Cloudflare technical information needed to deliver it. This can include your IP address, the page requested, and browser information. We rely on our legitimate interest in keeping the website available, diagnosing faults, and protecting it against misuse."
+  },
+  {
+    "group": "Privacy Policy",
+    "key": "privacy-policy-f41761c6f3",
+    "label": "Cookie information",
+    "type": "copy",
+    "default": "Cookie information"
+  },
+  {
+    "group": "Privacy Policy",
+    "key": "privacy-policy-6c8d0c31fd",
+    "label": "The animated scroll remembers the feather’s last flight",
+    "type": "copy",
+    "default": "The animated scroll remembers the feather’s last flight path and which paths remain in the current sequence. It keeps these choices in temporary browser storage for this tab so the animation can vary as you read. These entries contain only path numbers and are normally cleared when you close the tab."
+  },
+  {
+    "group": "Privacy Policy",
+    "key": "privacy-policy-f54603ffad",
+    "label": "Cloudflare Web Analytics is disabled for this website, ",
+    "type": "copy",
+    "default": "Cloudflare Web Analytics is disabled for this website, and the site does not load Vercel Web Analytics."
+  },
+  {
+    "group": "Privacy Policy",
+    "key": "privacy-policy-f92e601eb8",
+    "label": "External links",
+    "type": "copy",
+    "default": "External links"
+  },
+  {
+    "group": "Privacy Policy",
+    "key": "privacy-policy-4112b86e93",
+    "label": "If you choose to open Gmail, WhatsApp, or Facebook from",
+    "type": "copy",
+    "default": "If you choose to open Gmail, WhatsApp, or Facebook from our website, your browser connects to that service. Its own privacy policy explains how it handles information when you use it."
+  },
+  {
+    "group": "Privacy Policy",
+    "key": "privacy-policy-f79e85e189",
+    "label": "Your privacy rights",
+    "type": "copy",
+    "default": "Your privacy rights"
+  },
+  {
+    "group": "Privacy Policy",
+    "key": "privacy-policy-8498aa5c45",
+    "label": "You can email",
+    "type": "copy",
+    "default": "You can email "
+  },
+  {
+    "group": "Privacy Policy",
+    "key": "privacy-policy-f8a9f2dfd2",
+    "label": "to ask whether we hold personal information about you, ",
+    "type": "copy",
+    "default": " to ask whether we hold personal information about you, request a copy, correct an error, or ask for deletion. Depending on the circumstances, you may also ask us to restrict how we use your information, object to processing based on our legitimate interests, or receive information you provided in a portable format. If we rely on your consent for a particular use, you may withdraw it at any time."
+  },
+  {
+    "group": "Privacy Policy",
+    "key": "privacy-policy-1cd8b94dcd",
+    "label": "If you believe we have handled your personal data unlaw",
+    "type": "copy",
+    "default": "If you believe we have handled your personal data unlawfully, you have the right to lodge a complaint with the relevant data protection authority."
+  },
+  {
+    "group": "Disclaimer",
+    "key": "disclaimer-b0117b9ef1",
+    "label": "صفحۂ اول",
+    "type": "copy",
+    "default": "صفحۂ اول"
+  },
+  {
+    "group": "Disclaimer",
+    "key": "disclaimer-b801cd51fb",
+    "label": "وضاحت و حدودِ استعمال",
+    "type": "copy",
+    "default": "وضاحت و حدودِ استعمال"
+  },
+  {
+    "group": "Disclaimer",
+    "key": "disclaimer-dc66ab4376",
+    "label": "مشکیزہ روحانیت کا مقصد",
+    "type": "copy",
+    "default": "مشکیزہ روحانیت کا مقصد"
+  },
+  {
+    "group": "Disclaimer",
+    "key": "disclaimer-3e03e05669",
+    "label": "مشکیزہ روحانیت پر ہم اسمائے الٰہی، علمِ جفر، حسابِ ابجد",
+    "type": "copy",
+    "default": "مشکیزہ روحانیت پر ہم اسمائے الٰہی، علمِ جفر، حسابِ ابجد، علمُ الاعداد، علمِ نجوم، دست شناسی، تعویذات، الواح، طلسمات اور اوراد و وظائف کے بارے میں لکھتے ہیں۔ ہمارا مقصد ان موضوعات کو سادہ زبان میں پیش کرنا ہے، تاکہ جو قاری پہلی بار کسی اصطلاح، روایت یا طریقۂ حساب سے واقف ہو رہا ہو، وہ بھی اسے سمجھ سکے۔ جب ہم کسی کتاب سے کوئی بات نقل کرتے ہیں یا کسی صاحبِ علم کا تجربہ بیان کرتے ہیں تو ہماری کوشش ہوتی ہے کہ اس کا حوالہ اور پس منظر بھی قاری کے سامنے رہے۔"
+  },
+  {
+    "group": "Disclaimer",
+    "key": "disclaimer-a129353c4e",
+    "label": "دعا، اوراد و وظائف اور تعویذات",
+    "type": "copy",
+    "default": "دعا، اوراد و وظائف اور تعویذات"
+  },
+  {
+    "group": "Disclaimer",
+    "key": "disclaimer-67e7eee331",
+    "label": "ہمارا ایمان ہے کہ اللہ تعالیٰ کے حکم سے دعا تقدیر بدل س",
+    "type": "copy",
+    "default": "ہمارا ایمان ہے کہ اللہ تعالیٰ کے حکم سے دعا تقدیر بدل سکتی ہے۔ دعا میں ہم اپنی ضرورت، اپنی امید اور اپنے دل کی بات اللہ تعالیٰ کے حضور پیش کرتے ہیں۔ کبھی ہم اپنے الفاظ میں دعا مانگتے ہیں اور کبھی کسی منقول دعا، ورد یا وظیفے کے ذریعے اللہ تعالیٰ کی طرف رجوع کرتے ہیں۔"
+  },
+  {
+    "group": "Disclaimer",
+    "key": "disclaimer-208eec96b2",
+    "label": "اہلِ علم و فن نے برسوں کے مطالعے، ریاضت اور تجربے سے ال",
+    "type": "copy",
+    "default": "اہلِ علم و فن نے برسوں کے مطالعے، ریاضت اور تجربے سے اللہ تعالیٰ کی طرف رجوع کرنے کے مختلف طریقے اپنائے ہیں۔ اسی روایتی معنی میں ہم تعویذات اور طلسمات کو اپنی حاجت اللہ تعالیٰ کے حضور لکھ کر پیش کرنے کا ایک طریقہ سمجھتے ہیں۔ جیسے دعا میں انسان اپنی بات زبان سے عرض کرتا ہے، ویسے ہی اس طریقے میں وہ اپنی التجا کو تحریری صورت دیتا ہے۔"
+  },
+  {
+    "group": "Disclaimer",
+    "key": "disclaimer-29b87b5c32",
+    "label": "آپ جو ورد یا وظیفہ پڑھ رہے ہیں، جو عمل کر رہے ہیں، یا ج",
+    "type": "copy",
+    "default": "آپ جو ورد یا وظیفہ پڑھ رہے ہیں، جو عمل کر رہے ہیں، یا جو تعویذ، نقش، لوح یا دوسرا روحانی ذریعہ استعمال کر رہے ہیں، ہم اس بات کی "
+  },
+  {
+    "group": "Disclaimer",
+    "key": "disclaimer-6665c095ff",
+    "label": "سو فیصد ضمانت نہیں دیتے",
+    "type": "copy",
+    "default": "سو فیصد ضمانت نہیں دیتے"
+  },
+  {
+    "group": "Disclaimer",
+    "key": "disclaimer-002c5863b6",
+    "label": "کہ اس سے آپ کا کام ہو کر رہے گا یا کسی مقررہ وقت تک آپ ",
+    "type": "copy",
+    "default": " کہ اس سے آپ کا کام ہو کر رہے گا یا کسی مقررہ وقت تک آپ کی حاجت ضرور پوری ہو جائے گی۔ کسی بھی روحانی طریقے کے بارے میں ایسی ضمانت دینا غلط ہے۔"
+  },
+  {
+    "group": "Disclaimer",
+    "key": "disclaimer-0c36a4e75e",
+    "label": "ہمارا یقین ہے کہ اللہ تعالیٰ دعا اور کوشش کے ذریعے ایسے",
+    "type": "copy",
+    "default": "ہمارا یقین ہے کہ اللہ تعالیٰ دعا اور کوشش کے ذریعے ایسے اسباب پیدا فرما سکتا ہے جن سے کسی کام کی راہ کھل جائے اور وہ کام پورا ہو جائے۔ کام کا پورا ہونا بھی اللہ تعالیٰ کی مشیت سے ہے۔ اگر اللہ تعالیٰ کی مشیت میں وہ نتیجہ نہ ہو تو تمام ظاہری اسباب موجود ہونے کے باوجود بھی وہ کام پورا نہیں ہوتا۔"
+  },
+  {
+    "group": "Disclaimer",
+    "key": "disclaimer-2a4b6e2060",
+    "label": "یہ بھی ممکن ہے کہ اللہ تعالیٰ نے کسی کام کی تکمیل انسان",
+    "type": "copy",
+    "default": "یہ بھی ممکن ہے کہ اللہ تعالیٰ نے کسی کام کی تکمیل انسان کی محنت، دعا اور روحانی کوشش کے ذریعے مقدر فرمائی ہو۔ اسی لیے ہم اپنے حصے کی جسمانی محنت کرتے ہیں، دستیاب مادی وسائل اختیار کرتے ہیں اور دعا اور روحانی طریقوں سے اللہ تعالیٰ کی مدد طلب کرتے ہیں۔ اپنی کوشش کے بعد ہم نتیجہ اللہ تعالیٰ کی حکمت پر چھوڑ دیتے ہیں۔"
+  },
+  {
+    "group": "Disclaimer",
+    "key": "disclaimer-f2ac80c6f4",
+    "label": "حسابی نتائج اور تعبیرات",
+    "type": "copy",
+    "default": "حسابی نتائج اور تعبیرات"
+  },
+  {
+    "group": "Disclaimer",
+    "key": "disclaimer-46ecd03521",
+    "label": "اسمِ اعظم اور حسابِ ابجد کے حسابی آلات آپ کے درج کیے ہو",
+    "type": "copy",
+    "default": "اسمِ اعظم اور حسابِ ابجد کے حسابی آلات آپ کے درج کیے ہوئے حروف اور مقررہ طریقۂ حساب کے مطابق نتیجہ دکھاتے ہیں۔ نام کے املا یا حساب کا طریقہ بدلنے سے نتیجہ بھی بدل سکتا ہے۔"
+  },
+  {
+    "group": "Disclaimer",
+    "key": "disclaimer-ac559e62ae",
+    "label": "علمِ نجوم، دست شناسی اور علمِ جفر سے متعلق تعبیرات کو ا",
+    "type": "copy",
+    "default": "علمِ نجوم، دست شناسی اور علمِ جفر سے متعلق تعبیرات کو ان کے روایتی پس منظر میں پڑھیں۔ ان کی بنیاد پر مستقبل کے کسی واقعے کو یقینی نہ سمجھیں۔ صحت اور علاج کے فیصلوں کے لیے ڈاکٹر سے اور مالی یا قانونی معاملات میں متعلقہ ماہر سے مشورہ کریں۔"
+  },
+  {
+    "group": "Disclaimer",
+    "key": "disclaimer-5f579f5ec5",
+    "label": "انفرادی خدمات اور اجرت",
+    "type": "copy",
+    "default": "انفرادی خدمات اور اجرت"
+  },
+  {
+    "group": "Disclaimer",
+    "key": "disclaimer-a8530bd1da",
+    "label": "اگر آپ کسی تعویذ، لوح، طلسم یا علمِ جفر کے حساب کے لیے ",
+    "type": "copy",
+    "default": "اگر آپ کسی تعویذ، لوح، طلسم یا علمِ جفر کے حساب کے لیے ہم سے رابطہ کرتے ہیں تو ہم آپ کی درخواست سمجھنے، آپ کے سوالات کے جواب دینے اور کام کی تفصیل واضح کرنے میں آپ سے پورا تعاون کریں گے۔ آرڈر طے کرنے سے پہلے ہم آپ کو اجرت، سامان کی لاگت اور، اگر بھیجنے کا خرچ ہو، تو وہ بھی شامل کر کے کل رقم بتا دیں گے۔ کام تیار کرنے اور آپ تک پہنچانے کا متوقع وقت بھی پہلے ہی واضح کر دیا جائے گا۔"
+  },
+  {
+    "group": "Disclaimer",
+    "key": "disclaimer-c74729aded",
+    "label": "تاثیر اور نتیجے کی مدت۔",
+    "type": "copy",
+    "default": "تاثیر اور نتیجے کی مدت۔"
+  },
+  {
+    "group": "Disclaimer",
+    "key": "disclaimer-bf3f757b60",
+    "label": "اجرت کام کی تیاری اور اس پر صرف ہونے والے وقت کے لیے ہو",
+    "type": "copy",
+    "default": " اجرت کام کی تیاری اور اس پر صرف ہونے والے وقت کے لیے ہوتی ہے۔ ہم اپنی طرف سے دیے گئے کسی تعویذ، لوح، نقش، طلسم، ورد یا وظیفے کے لیے تاثیر ظاہر ہونے کی کوئی مدت مقرر نہیں کرتے۔ اگر کسی وظیفے کے لیے چند دن یا کوئی خاص تعداد بتائی جائے تو وہ اس وظیفے کو پڑھنے کا طریقہ ہے۔ ہم اس بات کی ضمانت نہیں دیتے کہ ان دنوں کے اندر یا ان کے بعد آپ کا مقصد ضرور پورا ہو جائے گا۔"
+  },
+  {
+    "group": "Disclaimer",
+    "key": "disclaimer-570e33e0c7",
+    "label": "کسی مخصوص شخص کے لیے تیار کی گئی چیز کی واپسی۔",
+    "type": "copy",
+    "default": "کسی مخصوص شخص کے لیے تیار کی گئی چیز کی واپسی۔"
+  },
+  {
+    "group": "Disclaimer",
+    "key": "disclaimer-48f5b9e4d7",
+    "label": "جب کوئی لوح، تعویذ، نقش یا طلسم آپ کے دیے ہوئے نام، تفص",
+    "type": "copy",
+    "default": " جب کوئی لوح، تعویذ، نقش یا طلسم آپ کے دیے ہوئے نام، تفصیل یا خاص ہدایات کے مطابق آپ کے لیے تیار کیا جاتا ہے تو ہم اسے کسی دوسرے شخص کے لیے استعمال نہیں کر سکتے۔ اسی وجہ سے ایسی چیز کی واپسی صرف ارادہ بدلنے کی بنیاد پر قبول نہیں کی جاتی۔ اگر چیز آپ کو خراب حالت میں ملے، ہم سے آپ کا دیا ہوا نام لکھنے میں غلطی ہوئی ہو، یا چیز طے شدہ تفصیل کے مطابق نہ ہو، تو "
+  },
+  {
+    "group": "Disclaimer",
+    "key": "disclaimer-e46d081a5b",
+    "label": "ہم سے رابطہ کریں",
+    "type": "copy",
+    "default": "ہم سے رابطہ کریں"
+  },
+  {
+    "group": "Disclaimer",
+    "key": "disclaimer-b151bafe6c",
+    "label": "۔ ایسی صورت میں آپ کے قانونی حقوق برقرار ہیں۔",
+    "type": "copy",
+    "default": "۔ ایسی صورت میں آپ کے قانونی حقوق برقرار ہیں۔"
+  },
+  {
+    "group": "Disclaimer",
+    "key": "disclaimer-77d3d7e41b",
+    "label": "مشکیزہ روحانیت — التماسِ دعا، سید حسن شاہ",
+    "type": "copy",
+    "default": "مشکیزہ روحانیت — التماسِ دعا، سید حسن شاہ"
+  },
+  {
+    "group": "Identity",
+    "key": "site_title",
+    "label": "Website title",
+    "type": "text",
+    "default": "مشکیزہ روحانیت"
+  },
+  {
+    "group": "Identity",
+    "key": "site_subtitle",
+    "label": "Website subtitle",
+    "type": "text",
+    "default": "علم و معرفت کا روحانی مرکز"
+  },
+  {
+    "group": "Identity",
+    "key": "site_footer",
+    "label": "Footer signature",
+    "type": "text",
+    "default": "التماس دعا سید حسن شاہ"
+  },
+  {
+    "group": "Motion",
+    "key": "cursor",
+    "label": "Sparkle cursor",
+    "type": "toggle",
+    "default": "on"
+  },
+  {
+    "group": "Motion",
+    "key": "smoke",
+    "label": "Lamp smoke",
+    "type": "toggle",
+    "default": "on"
+  },
+  {
+    "group": "Motion",
+    "key": "stars",
+    "label": "Desert stars",
+    "type": "toggle",
+    "default": "on"
+  },
+  {
+    "group": "Motion",
+    "key": "mashk",
+    "label": "Animated mashk",
+    "type": "toggle",
+    "default": "on"
+  },
+  {
+    "group": "Motion",
+    "key": "skyMeteors",
+    "label": "Header shooting stars",
+    "type": "toggle",
+    "default": "on"
+  },
+  {
+    "group": "Motion",
+    "key": "cardMeteors",
+    "label": "Card shooting stars",
+    "type": "toggle",
+    "default": "on"
+  },
+  {
+    "group": "Motion",
+    "key": "goldSand",
+    "label": "Header golden sand",
+    "type": "toggle",
+    "default": "on"
+  },
+  {
+    "group": "Motion",
+    "key": "headerStars",
+    "label": "Header stars",
+    "type": "toggle",
+    "default": "on"
+  },
+  {
+    "group": "Artwork",
+    "key": "desertImage",
+    "label": "Desert scene",
+    "type": "image",
+    "default": "/images/desert-scene.png"
+  },
+  {
+    "group": "Artwork",
+    "key": "headerImage",
+    "label": "Header sky",
+    "type": "image",
+    "default": "/images/hero-sky.png"
+  },
+  {
+    "group": "Artwork",
+    "key": "footerArt",
+    "label": "Footer artwork",
+    "type": "image",
+    "default": ""
+  },
+  {
+    "group": "Artwork",
+    "key": "footerScenery",
+    "label": "Footer skyline",
+    "type": "image",
+    "default": "/images/approved-reference-footer-scene.svg"
+  },
+  {
+    "group": "Artwork",
+    "key": "masthead",
+    "label": "Title backdrop",
+    "type": "image",
+    "default": "/images/reshmi/masthead.webp"
+  },
+  {
+    "group": "Footer links",
+    "key": "footer-fad0424c",
+    "label": "اسم اعظم",
+    "type": "link",
+    "default": "/#topic-ism-azam"
+  },
+  {
+    "group": "Footer links",
+    "key": "footer-a5cf0d67",
+    "label": "علم جفر",
+    "type": "link",
+    "default": "/#topic-jafar"
+  },
+  {
+    "group": "Footer links",
+    "key": "footer-2d709af6",
+    "label": "علم الاعداد",
+    "type": "link",
+    "default": "/#topic-adad"
+  },
+  {
+    "group": "Footer links",
+    "key": "footer-89542f70",
+    "label": "علم نجوم",
+    "type": "link",
+    "default": "/#topic-nujoom"
+  },
+  {
+    "group": "Footer links",
+    "key": "footer-d041d18f",
+    "label": "دست شناسی",
+    "type": "link",
+    "default": "/#topic-dast-shanasi"
+  },
+  {
+    "group": "Footer links",
+    "key": "footer-eec2be83",
+    "label": "ورد و وظائف",
+    "type": "link",
+    "default": "/#topic-wazaif"
+  },
+  {
+    "group": "Footer links",
+    "key": "footer-63b4f143",
+    "label": "تعویذات و طلسمات",
+    "type": "link",
+    "default": "/#topic-taweez"
+  },
+  {
+    "group": "Footer links",
+    "key": "footer-ec7bfb92",
+    "label": "اسم اعظم کیلکولیٹر",
+    "type": "link",
+    "default": "https://quran-analyzer.web.app/"
+  },
+  {
+    "group": "Footer links",
+    "key": "footer-e2a4cc74",
+    "label": "ابجد کیلکولیٹر",
+    "type": "link",
+    "default": "https://quran-analyzer.web.app/"
+  },
+  {
+    "group": "Footer links",
+    "key": "footer-a40be2b9",
+    "label": "علم الاعداد کیلکولیٹر",
+    "type": "link",
+    "default": "https://quran-analyzer.web.app/"
+  },
+  {
+    "group": "Footer links",
+    "key": "footer-9be02079",
+    "label": "قرآنی تجزیہ",
+    "type": "link",
+    "default": "https://quran-analyzer.web.app/"
+  },
+  {
+    "group": "Footer links",
+    "key": "footer-30d55108",
+    "label": "تمام روحانی ٹولز",
+    "type": "link",
+    "default": "/#topic-nawaz"
+  },
+  {
+    "group": "Footer links",
+    "key": "footer-01a5e5d3",
+    "label": "علمی و تحقیقی مضامین",
+    "type": "link",
+    "default": "/#published-articles"
+  },
+  {
+    "group": "Footer links",
+    "key": "footer-7f7f0d31",
+    "label": "روحانی کتب",
+    "type": "link",
+    "default": "/#home-topic-cards"
+  },
+  {
+    "group": "Footer links",
+    "key": "footer-e2ddf6e7",
+    "label": "اپنا مضمون ارسال کریں",
+    "type": "link",
+    "default": "mailto:mashkeezaeroohaniat@gmail.com"
+  },
+  {
+    "group": "Footer links",
+    "key": "footer-70389df4",
+    "label": "موضوع تجویز کریں",
+    "type": "link",
+    "default": "mailto:mashkeezaeroohaniat@gmail.com"
+  },
+  {
+    "group": "Footer links",
+    "key": "footer-1d6b7db0",
+    "label": "About Us",
+    "type": "link",
+    "default": "/about"
+  },
+  {
+    "group": "Footer links",
+    "key": "footer-a26770ab",
+    "label": "About the Founder",
+    "type": "link",
+    "default": "/about"
+  },
+  {
+    "group": "Footer links",
+    "key": "footer-9b91ce94",
+    "label": "Our Mission",
+    "type": "link",
+    "default": "/about"
+  },
+  {
+    "group": "Footer links",
+    "key": "footer-df94a777",
+    "label": "Contact Us",
+    "type": "link",
+    "default": "/contact"
+  },
+  {
+    "group": "Footer links",
+    "key": "footer-24e6eec6",
+    "label": "Email Us",
+    "type": "link",
+    "default": "mailto:mashkeezaeroohaniat@gmail.com"
+  },
+  {
+    "group": "Footer links",
+    "key": "footer-e8dd2dc4",
+    "label": "WhatsApp",
+    "type": "link",
+    "default": "https://wa.me/393888288898"
+  },
+  {
+    "group": "Footer links",
+    "key": "footer-cc99c2ee",
+    "label": "Send Message",
+    "type": "link",
+    "default": "/contact"
+  },
+  {
+    "group": "Footer links",
+    "key": "footer-53f568e1",
+    "label": "Facebook",
+    "type": "link",
+    "default": "https://www.facebook.com/share/1BFMniSQRW/"
+  },
+  {
+    "group": "Footer links",
+    "key": "footer-d867a5d8",
+    "label": "YouTube",
+    "type": "link",
+    "default": "https://youtube.com/@mashkeezaeroohaniat"
+  },
+  {
+    "group": "Footer links",
+    "key": "footer-de727348",
+    "label": "Privacy Policy",
+    "type": "link",
+    "default": "/privacy-policy"
+  },
+  {
+    "group": "Footer links",
+    "key": "footer-f92e0ebb",
+    "label": "Disclaimer",
+    "type": "link",
+    "default": "/disclaimer"
+  },
+  {
+    "group": "Footer links",
+    "key": "footer-3ff3fa9c",
+    "label": "Cookie Settings",
+    "type": "link",
+    "default": "/privacy-policy#cookie-information"
+  },
+  {
+    "group": "Footer links",
+    "key": "instagram",
+    "label": "Instagram",
+    "type": "link",
+    "default": ""
+  },
+  {
+    "group": "Contact",
+    "key": "mailbox",
+    "label": "Contact form and newsletter recipient",
+    "type": "email",
+    "default": "mashkeezaeroohaniat@gmail.com"
+  },
+  {
+    "group": "Contact",
+    "key": "contact-link-110",
+    "label": "Link destination · tel:+393888288898",
+    "type": "link",
+    "default": "tel:+393888288898"
+  },
+  {
+    "group": "Contact",
+    "key": "contact-link-111",
+    "label": "Link destination · https://wa.me/393888288898",
+    "type": "link",
+    "default": "https://wa.me/393888288898"
+  },
+  {
+    "group": "Contact",
+    "key": "contact-link-112",
+    "label": "Link destination · mailto:mashkeezaeroohaniat@gmail.com",
+    "type": "link",
+    "default": "mailto:mashkeezaeroohaniat@gmail.com"
+  },
+  {
+    "group": "Privacy Policy",
+    "key": "privacy-policy-link-113",
+    "label": "Link destination · mailto:mashkeezaeroohaniat@gmail.com",
+    "type": "link",
+    "default": "mailto:mashkeezaeroohaniat@gmail.com"
+  },
+  {
+    "group": "Privacy Policy",
+    "key": "privacy-policy-link-114",
+    "label": "Link destination · mailto:mashkeezaeroohaniat@gmail.com",
+    "type": "link",
+    "default": "mailto:mashkeezaeroohaniat@gmail.com"
+  },
+  {
+    "group": "Typography and layout",
+    "key": "gallerySize",
+    "label": "Gallery title size (px)",
+    "type": "size",
+    "default": ""
+  },
+  {
+    "group": "Typography and layout",
+    "key": "galleryColor",
+    "label": "Gallery title colour",
+    "type": "color",
+    "default": ""
+  },
+  {
+    "group": "Typography and layout",
+    "key": "readerColor",
+    "label": "Information page text colour",
+    "type": "color",
+    "default": ""
+  },
+  {
+    "group": "Typography and layout",
+    "key": "readerSize",
+    "label": "Information page text size (px)",
+    "type": "size",
+    "default": ""
+  },
+  {
+    "group": "Typography and layout",
+    "key": "cardGap",
+    "label": "Card spacing (px)",
+    "type": "size",
+    "default": ""
+  },
+  {
+    "group": "Typography and layout",
+    "key": "stripSpeed",
+    "label": "Featured card interval (seconds)",
+    "type": "seconds",
+    "default": "5"
+  },
+  {
+    "group": "Typography and layout",
+    "key": "stripVisible",
+    "label": "Featured cards strip",
+    "type": "toggle",
+    "default": "on"
+  }
+]

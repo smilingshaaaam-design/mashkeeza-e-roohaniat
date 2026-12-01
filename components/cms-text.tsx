@@ -1,6 +1,7 @@
 
 "use client";
 
+import { useSiteOptions } from './site-customization'
 import React, { useEffect, useState } from "react";
 
 const CMS_API =
@@ -79,6 +80,7 @@ export default function CmsText({
   fallback,
   className,
 }: CmsTextProps) {
+  const custom = useSiteOptions()[settingKey]
   const [value, setValue] = useState(
     fallback ?? DEFAULT_SETTINGS[settingKey]
   );
@@ -106,5 +108,6 @@ export default function CmsText({
     ? value.replace(/سید\s+شاہ/g, "سید حسن شاہ")
     : value;
 
-  return <span className={className} data-reference-title={settingKey === "site_title" && displayValue.trim() === "مشکیزہ روحانیت" ? "true" : undefined}>{displayValue}</span>;
+  const rendered = custom || displayValue;
+  return <span className={className} data-reference-title={settingKey === "site_title" && rendered.trim() === "مشکیزہ روحانیت" ? "true" : undefined}>{rendered}</span>;
 }

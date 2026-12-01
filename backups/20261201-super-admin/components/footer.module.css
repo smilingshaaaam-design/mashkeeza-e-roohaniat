@@ -1,0 +1,62 @@
+.footer{--art:url("/images/mashkeeza-parchment-footer.webp");position:relative;width:100%;margin:0 auto;container-type:inline-size}.sheet{position:relative;aspect-ratio:3/2;background:var(--art) center/100% 100%;mask: url("/images/footer-edge.png") center top / 100% auto no-repeat}.links{position:absolute;inset:0;pointer-events:none}.links :is(a,button){position:absolute;left:var(--x);top:var(--y);width:var(--w);height:var(--h);border:0;padding:0;pointer-events:auto;cursor:pointer;border-radius:4px;background:transparent;transition:transform 160ms ease,box-shadow 160ms ease;appearance:none}.links span{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}.links :is(a,button):focus-visible{outline:2px solid #703a08;outline-offset:1px}.links :is(a,button):is(:hover,:focus-visible,:active){background-image:var(--art);background-size:var(--sx) var(--sy);background-position:var(--bx) var(--by);box-shadow:0 1px 4px #75420d70,0 0 6px #ffe3a677;transform:translateY(-1px);z-index:1}.links input{pointer-events:auto;position:absolute;left:32.6%;top:41.8%;width:26.8%;height:4%;font:1.42cqw Georgia;color:#331900;border:0;background:#ffe7b3;padding:0 .5em}.links input::placeholder{color:#502b10}
+@media(max-width:650px){.sheet{aspect-ratio:3/0.94;background-size:100% auto;background-position:top}.links{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;padding:14px;background:linear-gradient(120deg,#efc27c,#ffdf99,#eac07c)}.links :is(a,button),.links input{position:static;width:100%;height:auto;min-height:44px;background:transparent;color:#492909;text-align:center;font:16px/1.6 Georgia,serif;padding:8px}.links span{position:static;width:auto;height:auto;clip-path:none}.links :is(a,button){text-decoration:underline;text-decoration-color:#93633288;text-underline-offset:4px}.links :is(a,button):is(:hover,:focus-visible,:active){background:#ffe5aa}.links input{grid-column:1/-1;background:#fff0ca;border:1px solid #906536}}
+@media(prefers-reduced-motion:reduce){.links :is(a,button){transition:none}.links :is(a,button):is(:hover,:focus-visible,:active){transform:none}}
+
+.credit {display:none}@media(max-width:650px){.credit{display:block;text-align:center;background:#efd093;color:#43260d;padding:12px}}
+
+/* Approved reference: replace the scenic strip only. The original parchment
+   artwork, newsletter, hit areas and brand icons below it remain unchanged. */
+:global(div:has(> .deewan-home-main > #home-topic-cards:not(:empty))) > .footer {
+  --art:url('/images/mashkeeza-parchment-footer-hd.svg');
+  --approved-join-offset:9.5vw;
+  padding-top:var(--approved-join-offset);
+  margin-top:-1.5vw;
+  background:transparent;
+}
+:global(div:has(> .deewan-home-main > #home-topic-cards:not(:empty))) > .footer::before {
+  content:"";
+  position:absolute;
+  z-index:1;
+  pointer-events:none;
+  top:-5vw;left:0;right:0;
+  aspect-ratio:708 / 191;
+  background:url('/images/approved-reference-footer-scene.svg') center top / 100% 100% no-repeat;
+}
+:global(div:has(> .deewan-home-main > #home-topic-cards:not(:empty))) > .footer .sheet { mask:none; }
+:global(div:has(> .deewan-home-main > #home-topic-cards:not(:empty))) > .footer .links {
+  top:var(--approved-join-offset);
+  z-index:2;
+}
+@media(max-width:650px){
+  :global(div:has(> .deewan-home-main > #home-topic-cards:not(:empty))) > .footer .links {top:auto;}
+}
+
+/* Brand marks replace the small printed monochrome icons, not the artwork.
+   Existing link coordinates and footer dimensions remain unchanged. */
+.links .brandIcon,.links .contactIcon {
+  display:block;position:absolute;pointer-events:none;object-fit:contain;
+}
+.links .brandIcon {
+  width:3.05cqw;height:3.05cqw;left:50%;top:50%;
+  transform:translate(-50%,-50%);
+}
+.links .contactIcon {
+  width:2.65cqw;height:2.65cqw;left:1.82cqw;top:50%;
+  transform:translate(-50%,-50%);
+}
+.links .instagramBrand {
+  position:absolute;left:var(--x);top:var(--y);width:var(--w);height:var(--h);
+  pointer-events:none;
+}
+@media(max-width:650px){
+  .links .socialBrand,.links .contactBrand {
+    display:flex;align-items:center;justify-content:center;gap:8px;
+  }
+  .links .brandIcon,.links .contactIcon {
+    position:static;transform:none;width:25px;height:25px;flex:none;
+  }
+  .links .instagramBrand {
+    position:static;width:auto;height:auto;min-height:44px;
+    display:flex;align-items:center;justify-content:center;
+  }
+}
