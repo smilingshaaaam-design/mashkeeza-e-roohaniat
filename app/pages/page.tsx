@@ -29,6 +29,7 @@ function PublishedPageContent() {
   const searchParams = useSearchParams();
   const slug = searchParams.get("slug") || "";
   const [page, setPage] = useState<CmsPage | null>(null);
+  const [readerChoice, setReaderChoice] = useState<{id:string; mode:"premium"|"scroll"} | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
 
@@ -60,9 +61,13 @@ function PublishedPageContent() {
     return () => controller.abort();
   }, [slug]);
 
+  const premium = isPremiumParchment(page?.body);
+  const scroll = isMagicalScrollEnabled(page?.use_magical_scroll);
+  const showPremium = premium && (!scroll || readerChoice?.id !== page?.id || readerChoice?.mode === "premium");
   return (
-    <main dir="rtl" className={`mx-auto min-h-[60vh] py-12 text-amber-100 ${page && isPremiumParchment(page.body) ? "premium-reader-shell" : "max-w-5xl px-5 sm:px-10"}`}>
-      {page && isPremiumParchment(page.body) ? <PremiumParchment key={page.id} item={page} /> : page && isMagicalScrollEnabled(page.use_magical_scroll) ? (
+    <main dir="rtl" className={`mx-auto min-h-[60vh] py-12 text-amber-100 ${showPremium ? "premium-reader-shell" : "max-w-5xl px-5 sm:px-10"}`}>
+      {page && premium && scroll && <nav aria-label="مطالعے کا انداز" className="relative z-30 mx-auto my-3 flex max-w-xl flex-wrap justify-center gap-2 text-sm"><button type="button" aria-pressed={showPremium} onClick={() => setReaderChoice({id:page.id,mode:"premium"})} className={`rounded-lg border border-amber-500 px-4 py-2 ${showPremium ? "bg-amber-200 text-amber-950" : "bg-slate-950 text-amber-100"}`}>قدیم رقعہ</button><button type="button" aria-pressed={!showPremium} onClick={() => setReaderChoice({id:page.id,mode:"scroll"})} className={`rounded-lg border border-amber-500 px-4 py-2 ${!showPremium ? "bg-amber-200 text-amber-950" : "bg-slate-950 text-amber-100"}`}>متحرک طومار</button></nav>}
+      {page && showPremium ? <PremiumParchment key={page.id} item={page} /> : page && isMagicalScrollEnabled(page.use_magical_scroll) ? (
         <MagicalScroll key={page.id} article={page} />
       ) : (
       <article className="relative isolate overflow-hidden rounded-2xl border border-amber-700/50 p-6 shadow-2xl sm:p-12" style={page ? articleBackgroundStyle(page) : { backgroundColor: '#0000008c' }}>
